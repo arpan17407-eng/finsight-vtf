@@ -1,0 +1,67 @@
+{
+  "task_id": "dense_legend_series_tracing_tier_2_dense_s102_042beae2",
+  "seed": 102,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_2_dense",
+  "capability_tested": "dense_legend_series_rank_attribution",
+  "image_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s102\\dense_legend_series_tracing_tier_2_dense_s102.png",
+  "question": "Look at the multi-line chart. At period 'Jun', identify the top 3 lines by value (highest first). Match each line to its legend entry using color, marker shape, and dash style. List the 3 portfolio names in descending order of their value at 'Jun'.",
+  "answer_format_hint": "Ordered list of 3 portfolio names, highest value first",
+  "reference_answer": [
+    "Grid Storage",
+    "Foundry Ops",
+    "APAC Core"
+  ],
+  "verifier": {
+    "answer_type": "ordered_list",
+    "abs_tolerance": null,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "multi_line_main_line_0_pt_5_5",
+    "multi_line_main_line_1_pt_5_13",
+    "multi_line_main_line_2_pt_5_21",
+    "multi_line_main_line_3_pt_5_29",
+    "multi_line_main_line_4_pt_5_37"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 733.9,
+      "y0": 552.7,
+      "x1": 747.9,
+      "y1": 566.7
+    },
+    {
+      "x0": 733.9,
+      "y0": 372.5,
+      "x1": 747.9,
+      "y1": 386.5
+    },
+    {
+      "x0": 733.9,
+      "y0": 612.7,
+      "x1": 747.9,
+      "y1": 626.7
+    },
+    {
+      "x0": 733.9,
+      "y0": 432.6,
+      "x1": 747.9,
+      "y1": 446.6
+    },
+    {
+      "x0": 733.9,
+      "y0": 792.9,
+      "x1": 747.9,
+      "y1": 806.9
+    }
+  ],
+  "why_visual_required": "Multiple crossing lines with similar colors require tracing each curve through intersections and matching to legend entries by multiple visual attributes.",
+  "real_world_impact": "Misidentifying which portfolio line is which in dense performance charts could lead to wrong rebalancing decisions in asset management.",
+  "dashboard_spec_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s102\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s102\\layout.json"
+}

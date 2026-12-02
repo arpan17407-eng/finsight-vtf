@@ -1,0 +1,266 @@
+{
+  "dashboard_id": "cross_panel_reconciliation_tier_2_dense_s100",
+  "seed": 100,
+  "family": "cross_panel_reconciliation",
+  "tier": "tier_2_dense",
+  "company_name": "Northstar Semi",
+  "report_period": "Risk Committee Deck",
+  "currency": "USD",
+  "title": "Northstar Semi — Cross-Panel Financial Reconciliation",
+  "subtitle": "Risk Committee Deck | Stacked Visual Chart vs. Filed Ledger Table",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "institutional_light",
+    "fig_bg": "#F8FAFC",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#CBD5E1",
+    "text_primary": "#0F172A",
+    "text_muted": "#475569",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#1D4ED8",
+      "#059669",
+      "#D97706",
+      "#DC2626",
+      "#7C3AED",
+      "#0891B2"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#059669",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Board Audit Summary",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_table_total",
+          "title": "Table Reported Total",
+          "display_value": "$920M",
+          "numeric_value": 920.0,
+          "unit": "$M",
+          "delta_text": "Per Ledger Schedule",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_periods",
+          "title": "Audit Horizon",
+          "display_value": "Q4'24 - Q4'25",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "3 Active Segments",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_audit_flag",
+          "title": "Reconciliation Status",
+          "display_value": "Pending Visual Check",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Compare Chart vs Table",
+          "status": "warning"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "stacked_chart",
+      "title": "Plotted Quarterly Revenue Breakdown (Stacked $M)",
+      "subtitle": "Visual stack height equals sum of segment contributions",
+      "chart_type": "stacked_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        7
+      ],
+      "x_labels": [
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25",
+        "Q4'25"
+      ],
+      "series": [
+        {
+          "series_id": "seg_0",
+          "name": "APAC Core",
+          "unit": "$M",
+          "values": [
+            80.0,
+            90.0,
+            40.0,
+            40.0,
+            40.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#1D4ED8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "seg_1",
+          "name": "Edge Compute",
+          "unit": "$M",
+          "values": [
+            100.0,
+            70.0,
+            30.0,
+            60.0,
+            80.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#059669",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "seg_2",
+          "name": "LATAM Ops",
+          "unit": "$M",
+          "values": [
+            60.0,
+            70.0,
+            60.0,
+            50.0,
+            50.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#D97706",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Total Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 300.0,
+        "tick_step": 50.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "audit_table",
+      "title": "Filed Ledger Schedule ($M)",
+      "subtitle": "Verify reported period totals against plotted bar heights",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        7,
+        8,
+        5
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Period",
+          "APAC Core",
+          "Edge Compute",
+          "LATAM Ops",
+          "Reported Total ($M)"
+        ],
+        "rows": [
+          [
+            "Q4'24",
+            "$80M",
+            "$100M",
+            "$60M",
+            "$240M"
+          ],
+          [
+            "Q1'25",
+            "$90M",
+            "$70M",
+            "$70M",
+            "$230M"
+          ],
+          [
+            "Q2'25",
+            "$40M",
+            "$30M",
+            "$60M",
+            "$130M"
+          ],
+          [
+            "Q3'25",
+            "$40M",
+            "$60M",
+            "$50M",
+            "$150M"
+          ],
+          [
+            "Q4'25",
+            "$40M",
+            "$80M",
+            "$50M",
+            "$170M"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "has_discrepancy": false,
+    "target_period": "NONE",
+    "discrepancy_idx": null,
+    "chart_value": 920.0,
+    "stated_value": 920.0,
+    "grand_total_chart": 920.0,
+    "reported_grand_total": 920.0
+  }
+}

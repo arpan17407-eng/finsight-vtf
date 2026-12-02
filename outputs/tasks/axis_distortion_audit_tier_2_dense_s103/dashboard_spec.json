@@ -1,0 +1,228 @@
+{
+  "dashboard_id": "axis_distortion_audit_tier_2_dense_s103",
+  "seed": 103,
+  "family": "axis_distortion_audit",
+  "tier": "tier_2_dense",
+  "company_name": "Aethelgard Capital",
+  "report_period": "Q4 2025 Board Pack",
+  "currency": "USD",
+  "title": "Aethelgard Capital — Multi-Panel Scale & Axis Integrity Audit",
+  "subtitle": "Q4 2025 Board Pack | Visual Proportion vs. True Numeric Scale",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "muted_print",
+    "fig_bg": "#FAF8F5",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#D6D3D1",
+    "text_primary": "#1C1917",
+    "text_muted": "#57534E",
+    "grid_color": "#E7E5E4",
+    "palette": [
+      "#2563EB",
+      "#EA580C",
+      "#16A34A",
+      "#9333EA",
+      "#DC2626",
+      "#0D9488"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#15803D",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Scale Calibration Overview",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_p1",
+          "title": "Panel A Scale",
+          "display_value": "Linear (0-100)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Zero Baseline",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_p2",
+          "title": "Panel B Mode",
+          "display_value": "Inverted",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Axis Ticks",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_cats",
+          "title": "Units Audited",
+          "display_value": "5 Divisions",
+          "numeric_value": 5.0,
+          "unit": "",
+          "delta_text": "Q4 2025 Board Pack",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_a_clean",
+      "title": "Panel A: Benchmark Index (Standard Zero Baseline)",
+      "subtitle": "Linear 0-100 reference scale",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        5
+      ],
+      "x_labels": [
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25"
+      ],
+      "series": [
+        {
+          "series_id": "bench_idx",
+          "name": "Benchmark Score",
+          "unit": "pts",
+          "values": [
+            60.0,
+            40.0,
+            70.0,
+            80.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#2563EB",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Score (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 100.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_b_trap",
+      "title": "Panel B: Cost per Ticket ($ — Inverted Axis)",
+      "subtitle": "Unit Cost ($): Y-axis runs top-to-bottom (0 at top, 80 at bottom)",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        5,
+        8,
+        7
+      ],
+      "x_labels": [
+        "EMEA Cloud",
+        "Grid Storage",
+        "Edge Compute",
+        "NA Enterprise",
+        "LATAM Ops"
+      ],
+      "series": [
+        {
+          "series_id": "trap_series",
+          "name": "Cost per Ticket ($ — Inverted Axis)",
+          "unit": "$",
+          "values": [
+            25.0,
+            75.0,
+            55.0,
+            15.0,
+            45.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#EA580C",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Cost per Ticket ($ — Inverted Axis)",
+        "unit": "$",
+        "scale_mode": "inverted",
+        "vmin": 0.0,
+        "vmax": 80.0,
+        "tick_step": 20.0,
+        "inverted": true,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "trap_kind": "inverted",
+    "cats": [
+      "EMEA Cloud",
+      "Grid Storage",
+      "Edge Compute",
+      "NA Enterprise",
+      "LATAM Ops"
+    ],
+    "vals": [
+      25.0,
+      75.0,
+      55.0,
+      15.0,
+      45.0
+    ],
+    "min_cat": "NA Enterprise",
+    "min_val": 15.0,
+    "max_cat": "Grid Storage",
+    "max_val": 75.0
+  }
+}

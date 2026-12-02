@@ -1,0 +1,59 @@
+{
+  "task_id": "cross_panel_reconciliation_tier_3_degraded_s103_e2914df9",
+  "seed": 103,
+  "family": "cross_panel_reconciliation",
+  "tier": "tier_3_degraded",
+  "capability_tested": "cross_panel_chart_table_reconciliation",
+  "image_path": "outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s103\\cross_panel_reconciliation_tier_3_degraded_s103.png",
+  "question": "Compare the stacked bar chart (left panel) with the filed ledger table (right panel). The stacked bar heights represent actual charted revenue, while the table's 'Reported Total' column lists filed totals. Is there any period where the chart's total stack height does NOT match the table's reported total? If so, name the period and state both the chart-implied total and the table's stated total.",
+  "answer_format_hint": "JSON with 'discrepancy_found' (bool). If true, include 'period', 'chart_total', 'table_total'.",
+  "reference_answer": {
+    "discrepancy_found": true,
+    "period": "Q1'25",
+    "chart_total": 190.0,
+    "table_total": 130.0
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 25.0,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "discrepancy_found",
+      "period",
+      "chart_total",
+      "table_total"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "stacked_chart_seg_0_bar_4_4",
+    "stacked_chart_seg_1_bar_4_9",
+    "stacked_chart_seg_2_bar_4_14"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 779.5,
+      "y0": 835.9,
+      "x1": 863.7,
+      "y1": 920.0
+    },
+    {
+      "x0": 779.5,
+      "y0": 646.7,
+      "x1": 863.7,
+      "y1": 835.9
+    },
+    {
+      "x0": 779.5,
+      "y0": 520.6,
+      "x1": 863.7,
+      "y1": 646.7
+    }
+  ],
+  "why_visual_required": "The model must read bar heights from a stacked chart and compare them against a companion table, requiring cross-panel visual integration.",
+  "real_world_impact": "Undetected discrepancies between visual reports and filed ledger data can allow accounting errors or fraud to pass board review.",
+  "dashboard_spec_path": "outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s103\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s103\\layout.json"
+}

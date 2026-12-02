@@ -1,0 +1,42 @@
+{
+  "task_id": "abstention_and_occlusion_tier_2_dense_s102_32e033e0",
+  "seed": 102,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_2_dense",
+  "capability_tested": "calibrated_abstention_clipped_axis",
+  "image_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s102\\abstention_and_occlusion_tier_2_dense_s102.png",
+  "question": "What is the exact value of 'Net Revenue ($M)' at period 'Q3'24'? If the value is not clearly visible or determinable from the image alone, you MUST answer 'ABSTAIN' and explain why. Do NOT guess or extrapolate.",
+  "answer_format_hint": "Either a numeric value, or 'ABSTAIN' with a reason",
+  "reference_answer": "ABSTAIN",
+  "verifier": {
+    "answer_type": "abstention",
+    "abs_tolerance": null,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": "The bar for 'Q3'24' extends beyond the Y-axis maximum — the value is clipped and cannot be determined."
+  },
+  "evidence_element_ids": [
+    "occ_main_rev_series_bar_2_2",
+    "occ_main_occlusion_0"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 616.6,
+      "y0": 0.0,
+      "x1": 771.5,
+      "y1": 920.0
+    },
+    {
+      "x0": 614.3,
+      "y0": 289.4,
+      "x1": 773.8,
+      "y1": 352.5
+    }
+  ],
+  "why_visual_required": "The clipped axis prevents reading the value — the model must recognize visual insufficiency rather than hallucinating an answer.",
+  "real_world_impact": "In medical imaging or financial auditing, guessing when data is obscured can lead to patient harm or regulatory violations.",
+  "dashboard_spec_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s102\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s102\\layout.json"
+}

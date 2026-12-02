@@ -1,0 +1,83 @@
+{
+  "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s101_4954b3c8",
+  "seed": 101,
+  "family": "visual_anomaly_and_waterfall",
+  "tier": "tier_1_clean",
+  "capability_tested": "waterfall_visual_anomaly_flag_identification",
+  "image_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s101\\visual_anomaly_and_waterfall_tier_1_clean_s101.png",
+  "question": "The waterfall chart highlights one bar with a THICK RED BORDER to indicate 'Audit Flagged'. Which driver has the red border? What is its signed delta value in $M? ",
+  "answer_format_hint": "JSON with 'flagged_driver' (string) and 'flagged_delta' (signed number in $M)",
+  "reference_answer": {
+    "flagged_driver": "FX Headwind",
+    "flagged_delta": 40.0
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 5.0,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "flagged_driver",
+      "flagged_delta"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "waterfall_main_ebitda_bridge_bar_0_0",
+    "waterfall_main_ebitda_bridge_bar_1_1",
+    "waterfall_main_ebitda_bridge_bar_2_2",
+    "waterfall_main_ebitda_bridge_bar_3_3",
+    "waterfall_main_ebitda_bridge_bar_4_4",
+    "waterfall_main_ebitda_bridge_bar_5_5",
+    "waterfall_main_ebitda_bridge_bar_6_6"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 138.2,
+      "y0": 583.7,
+      "x1": 207.9,
+      "y1": 920.0
+    },
+    {
+      "x0": 267.2,
+      "y0": 520.6,
+      "x1": 336.9,
+      "y1": 583.7
+    },
+    {
+      "x0": 396.2,
+      "y0": 520.6,
+      "x1": 465.9,
+      "y1": 552.2
+    },
+    {
+      "x0": 525.2,
+      "y0": 468.1,
+      "x1": 594.9,
+      "y1": 552.2
+    },
+    {
+      "x0": 654.3,
+      "y0": 468.1,
+      "x1": 723.9,
+      "y1": 541.6
+    },
+    {
+      "x0": 783.3,
+      "y0": 499.6,
+      "x1": 853.0,
+      "y1": 541.6
+    },
+    {
+      "x0": 912.3,
+      "y0": 499.6,
+      "x1": 982.0,
+      "y1": 920.0
+    }
+  ],
+  "why_visual_required": "Must detect subtle red border styling on one specific bar among many, then read its label and value.",
+  "real_world_impact": "Missing audit-flagged line items in variance bridges could allow material misstatements to go unchallenged.",
+  "dashboard_spec_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s101\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s101\\layout.json"
+}

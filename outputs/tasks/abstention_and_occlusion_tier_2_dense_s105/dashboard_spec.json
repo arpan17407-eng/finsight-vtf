@@ -1,0 +1,182 @@
+{
+  "dashboard_id": "abstention_and_occlusion_tier_2_dense_s105",
+  "seed": 105,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_2_dense",
+  "company_name": "Vertex Robotics",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Vertex Robotics — Data Sufficiency & Calibration Check",
+  "subtitle": "H2 Quantitative Review | Do Not Guess When Visual Evidence Is Obstructed",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "terminal_dark",
+    "fig_bg": "#0B1120",
+    "panel_bg": "#111827",
+    "panel_border": "#334155",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "grid_color": "#1E293B",
+    "palette": [
+      "#38BDF8",
+      "#34D399",
+      "#FBBF24",
+      "#F87171",
+      "#A78BFA",
+      "#FB7185"
+    ],
+    "accent_alert": "#EF4444",
+    "accent_positive": "#10B981",
+    "accent_negative": "#F43F5E"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Visual Evidence Sufficiency Gate",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_policy",
+          "title": "Reporting Rule",
+          "display_value": "Verify Visible Plot",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Never Extrapolate",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_period",
+          "title": "Target Horizon",
+          "display_value": "Q3'24 - Q4'25",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "H2 Quantitative Review",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_scope",
+          "title": "Target Series",
+          "display_value": "Net Revenue ($M)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Inspect Q4'24",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "occ_main",
+      "title": "Quarterly Net Revenue ($M)",
+      "subtitle": "Report exact value or ABSTAIN if visually obstructed / clipped",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        12
+      ],
+      "x_labels": [
+        "Q3'24",
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25",
+        "Q4'25"
+      ],
+      "series": [
+        {
+          "series_id": "rev_series",
+          "name": "Net Revenue ($M)",
+          "unit": "$M",
+          "values": [
+            40.0,
+            80.0,
+            120.0,
+            130.0,
+            90.0,
+            80.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#38BDF8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "guidance_line",
+          "name": "Quarterly Baseline Forecast ($M)",
+          "unit": "$M",
+          "values": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#FBBF24",
+          "linestyle": "--",
+          "marker": "s",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Net Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 160.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "should_abstain": false,
+    "occlusion_kind": "none",
+    "target_period": "Q4'24",
+    "target_idx": 1,
+    "target_series_name": "Net Revenue ($M)",
+    "target_value": 80.0
+  }
+}

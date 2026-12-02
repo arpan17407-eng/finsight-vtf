@@ -1,0 +1,49 @@
+{
+  "task_id": "abstention_and_occlusion_tier_3_degraded_s103_ae8615c4",
+  "seed": 103,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_3_degraded",
+  "capability_tested": "calibrated_abstention_missing_legend_entry",
+  "image_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s103\\abstention_and_occlusion_tier_3_degraded_s103.png",
+  "question": "What is the exact value of 'NA Enterprise' at period 'Q4'24'? If the value is not clearly visible or determinable from the image alone, you MUST answer 'ABSTAIN' and explain why. Do NOT guess or extrapolate.",
+  "answer_format_hint": "Either a numeric value, or 'ABSTAIN' with a reason",
+  "reference_answer": "ABSTAIN",
+  "verifier": {
+    "answer_type": "abstention",
+    "abs_tolerance": null,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": "One series line has no legend entry — the identity of the line at 'Q4'24' cannot be confirmed."
+  },
+  "evidence_element_ids": [
+    "occ_main_s0_pt_1_1",
+    "occ_main_s1_pt_1_7",
+    "occ_main_s2_pt_1_13"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 412.6,
+      "y0": 503.1,
+      "x1": 426.6,
+      "y1": 517.1
+    },
+    {
+      "x0": 412.6,
+      "y0": 755.4,
+      "x1": 426.6,
+      "y1": 769.4
+    },
+    {
+      "x0": 412.6,
+      "y0": 471.6,
+      "x1": 426.6,
+      "y1": 485.6
+    }
+  ],
+  "why_visual_required": "The missing legend entry prevents reading the value — the model must recognize visual insufficiency rather than hallucinating an answer.",
+  "real_world_impact": "In medical imaging or financial auditing, guessing when data is obscured can lead to patient harm or regulatory violations.",
+  "dashboard_spec_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s103\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s103\\layout.json"
+}

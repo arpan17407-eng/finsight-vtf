@@ -1,0 +1,266 @@
+{
+  "dashboard_id": "cross_panel_reconciliation_tier_2_dense_s103",
+  "seed": 103,
+  "family": "cross_panel_reconciliation",
+  "tier": "tier_2_dense",
+  "company_name": "Aethelgard Capital",
+  "report_period": "Q4 2025 Board Pack",
+  "currency": "USD",
+  "title": "Aethelgard Capital — Cross-Panel Financial Reconciliation",
+  "subtitle": "Q4 2025 Board Pack | Stacked Visual Chart vs. Filed Ledger Table",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "muted_print",
+    "fig_bg": "#FAF8F5",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#D6D3D1",
+    "text_primary": "#1C1917",
+    "text_muted": "#57534E",
+    "grid_color": "#E7E5E4",
+    "palette": [
+      "#2563EB",
+      "#EA580C",
+      "#16A34A",
+      "#9333EA",
+      "#DC2626",
+      "#0D9488"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#15803D",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Board Audit Summary",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_table_total",
+          "title": "Table Reported Total",
+          "display_value": "$970M",
+          "numeric_value": 970.0,
+          "unit": "$M",
+          "delta_text": "Per Ledger Schedule",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_periods",
+          "title": "Audit Horizon",
+          "display_value": "Q1'24 - Q1'25",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "3 Active Segments",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_audit_flag",
+          "title": "Reconciliation Status",
+          "display_value": "Pending Visual Check",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Compare Chart vs Table",
+          "status": "warning"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "stacked_chart",
+      "title": "Plotted Quarterly Revenue Breakdown (Stacked $M)",
+      "subtitle": "Visual stack height equals sum of segment contributions",
+      "chart_type": "stacked_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        7
+      ],
+      "x_labels": [
+        "Q1'24",
+        "Q2'24",
+        "Q3'24",
+        "Q4'24",
+        "Q1'25"
+      ],
+      "series": [
+        {
+          "series_id": "seg_0",
+          "name": "EMEA Cloud",
+          "unit": "$M",
+          "values": [
+            100.0,
+            80.0,
+            40.0,
+            100.0,
+            40.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#2563EB",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "seg_1",
+          "name": "Edge Compute",
+          "unit": "$M",
+          "values": [
+            50.0,
+            60.0,
+            30.0,
+            30.0,
+            60.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#EA580C",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "seg_2",
+          "name": "LATAM Ops",
+          "unit": "$M",
+          "values": [
+            40.0,
+            50.0,
+            70.0,
+            50.0,
+            90.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "stacked_bar",
+          "color": "#16A34A",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Total Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 250.0,
+        "tick_step": 50.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "audit_table",
+      "title": "Filed Ledger Schedule ($M)",
+      "subtitle": "Verify reported period totals against plotted bar heights",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        7,
+        8,
+        5
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Period",
+          "EMEA Cloud",
+          "Edge Compute",
+          "LATAM Ops",
+          "Reported Total ($M)"
+        ],
+        "rows": [
+          [
+            "Q1'24",
+            "$100M",
+            "$50M",
+            "$40M",
+            "$190M"
+          ],
+          [
+            "Q2'24",
+            "$80M",
+            "$60M",
+            "$50M",
+            "$190M"
+          ],
+          [
+            "Q3'24",
+            "$40M",
+            "$30M",
+            "$70M",
+            "$140M"
+          ],
+          [
+            "Q4'24",
+            "$100M",
+            "$30M",
+            "$50M",
+            "$180M"
+          ],
+          [
+            "Q1'25",
+            "$40M",
+            "$60M",
+            "$90M",
+            "$270M"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "has_discrepancy": true,
+    "target_period": "Q1'25",
+    "discrepancy_idx": 4,
+    "chart_value": 190.0,
+    "stated_value": 270.0,
+    "grand_total_chart": 890.0,
+    "reported_grand_total": 970.0
+  }
+}

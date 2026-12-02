@@ -1,0 +1,999 @@
+{
+  "dashboard_id": "dense_legend_series_tracing_tier_2_dense_s105",
+  "image_width": 1600,
+  "image_height": 1000,
+  "elements": [
+    {
+      "element_id": "multi_line_main_line_0_pt_0_0",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 131.2,
+        "y0": 792.9,
+        "x1": 145.2,
+        "y1": 806.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_1_1",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 251.7,
+        "y0": 402.5,
+        "x1": 265.7,
+        "y1": 416.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_2_2",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 372.3,
+        "y0": 372.5,
+        "x1": 386.3,
+        "y1": 386.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_3_3",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 492.8,
+        "y0": 522.6,
+        "x1": 506.8,
+        "y1": 536.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_4_4",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 613.4,
+        "y0": 672.8,
+        "x1": 627.4,
+        "y1": 686.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_5_5",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 733.9,
+        "y0": 792.9,
+        "x1": 747.9,
+        "y1": 806.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_6_6",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 854.4,
+        "y0": 702.8,
+        "x1": 868.4,
+        "y1": 716.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_0_pt_7_7",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_0",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#38BDF8",
+      "bbox": {
+        "x0": 975.0,
+        "y0": 492.6,
+        "x1": 989.0,
+        "y1": 506.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_0_8",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 131.2,
+        "y0": 492.6,
+        "x1": 145.2,
+        "y1": 506.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_1_9",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 251.7,
+        "y0": 402.5,
+        "x1": 265.7,
+        "y1": 416.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_2_10",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 372.3,
+        "y0": 582.7,
+        "x1": 386.3,
+        "y1": 596.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_3_11",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 492.8,
+        "y0": 762.9,
+        "x1": 506.8,
+        "y1": 776.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_4_12",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 613.4,
+        "y0": 432.6,
+        "x1": 627.4,
+        "y1": 446.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_5_13",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 733.9,
+        "y0": 642.7,
+        "x1": 747.9,
+        "y1": 656.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_6_14",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 854.4,
+        "y0": 462.6,
+        "x1": 868.4,
+        "y1": 476.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_1_pt_7_15",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_1",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#34D399",
+      "bbox": {
+        "x0": 975.0,
+        "y0": 372.5,
+        "x1": 989.0,
+        "y1": 386.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_0_16",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 131.2,
+        "y0": 612.7,
+        "x1": 145.2,
+        "y1": 626.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_1_17",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 251.7,
+        "y0": 642.7,
+        "x1": 265.7,
+        "y1": 656.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_2_18",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 372.3,
+        "y0": 792.9,
+        "x1": 386.3,
+        "y1": 806.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_3_19",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 492.8,
+        "y0": 762.9,
+        "x1": 506.8,
+        "y1": 776.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_4_20",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 613.4,
+        "y0": 372.5,
+        "x1": 627.4,
+        "y1": 386.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_5_21",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 733.9,
+        "y0": 402.5,
+        "x1": 747.9,
+        "y1": 416.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_6_22",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 854.4,
+        "y0": 372.5,
+        "x1": 868.4,
+        "y1": 386.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_2_pt_7_23",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_2",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#FBBF24",
+      "bbox": {
+        "x0": 975.0,
+        "y0": 522.6,
+        "x1": 989.0,
+        "y1": 536.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_0_24",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 131.2,
+        "y0": 672.8,
+        "x1": 145.2,
+        "y1": 686.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_1_25",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 251.7,
+        "y0": 792.9,
+        "x1": 265.7,
+        "y1": 806.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_2_26",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 372.3,
+        "y0": 702.8,
+        "x1": 386.3,
+        "y1": 716.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_3_27",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 492.8,
+        "y0": 522.6,
+        "x1": 506.8,
+        "y1": 536.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_4_28",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 613.4,
+        "y0": 732.8,
+        "x1": 627.4,
+        "y1": 746.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_5_29",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 733.9,
+        "y0": 402.5,
+        "x1": 747.9,
+        "y1": 416.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_6_30",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 854.4,
+        "y0": 582.7,
+        "x1": 868.4,
+        "y1": 596.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_3_pt_7_31",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_3",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#F87171",
+      "bbox": {
+        "x0": 975.0,
+        "y0": 762.9,
+        "x1": 989.0,
+        "y1": 776.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_0_32",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 131.2,
+        "y0": 732.8,
+        "x1": 145.2,
+        "y1": 746.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_1_33",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 251.7,
+        "y0": 672.8,
+        "x1": 265.7,
+        "y1": 686.8
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_2_34",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 372.3,
+        "y0": 462.6,
+        "x1": 386.3,
+        "y1": 476.6
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_3_35",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 492.8,
+        "y0": 372.5,
+        "x1": 506.8,
+        "y1": 386.5
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_4_36",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 613.4,
+        "y0": 552.7,
+        "x1": 627.4,
+        "y1": 566.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_5_37",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 733.9,
+        "y0": 642.7,
+        "x1": 747.9,
+        "y1": 656.7
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_6_38",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 854.4,
+        "y0": 792.9,
+        "x1": 868.4,
+        "y1": 806.9
+      }
+    },
+    {
+      "element_id": "multi_line_main_line_4_pt_7_39",
+      "panel_id": "multi_line_main",
+      "kind": "point",
+      "series_id": "line_4",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#A78BFA",
+      "bbox": {
+        "x0": 975.0,
+        "y0": 762.9,
+        "x1": 989.0,
+        "y1": 776.9
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_series_cnt",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Tracked Portfolios: 5 Series",
+      "color_hex": null,
+      "bbox": {
+        "x0": 96.0,
+        "y0": 92.9,
+        "x1": 530.1,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_horizon",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Time Window: Jan -> Aug",
+      "color_hex": null,
+      "bbox": {
+        "x0": 590.9,
+        "y0": 92.9,
+        "x1": 1025.1,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_scale",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Index Range: 0 - 100 pts",
+      "color_hex": null,
+      "bbox": {
+        "x0": 1085.9,
+        "y0": 92.9,
+        "x1": 1520.0,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "multi_line_main_legend_0",
+      "panel_id": "multi_line_main",
+      "kind": "legend_text",
+      "series_id": null,
+      "period_index": null,
+      "text": null,
+      "color_hex": null,
+      "bbox": {
+        "x0": 875.8,
+        "y0": 295.9,
+        "x1": 1017.7,
+        "y1": 403.0
+      }
+    }
+  ],
+  "ocr_tokens": [
+    {
+      "panel_id": "title",
+      "text": "Vertex Robotics — Multi-Series Trajectory & Legend Attribution",
+      "bbox": {
+        "x0": 378.5,
+        "y0": 35.0,
+        "x1": 1221.5,
+        "y1": 59.3
+      }
+    },
+    {
+      "panel_id": "subtitle",
+      "text": "H2 Quantitative Review | Crossing Curve Disambiguation",
+      "bbox": {
+        "x0": 557.5,
+        "y0": 62.0,
+        "x1": 1042.5,
+        "y1": 79.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Tracked Portfolios",
+      "bbox": {
+        "x0": 250.6,
+        "y0": 112.7,
+        "x1": 375.5,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "5 Series",
+      "bbox": {
+        "x0": 260.1,
+        "y0": 144.6,
+        "x1": 366.1,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Legend Matched",
+      "bbox": {
+        "x0": 260.1,
+        "y0": 183.3,
+        "x1": 366.1,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Time Window",
+      "bbox": {
+        "x0": 760.4,
+        "y0": 112.7,
+        "x1": 855.6,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Jan -> Aug",
+      "bbox": {
+        "x0": 740.0,
+        "y0": 144.6,
+        "x1": 876.0,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "8 Checkpoints",
+      "bbox": {
+        "x0": 762.0,
+        "y0": 183.3,
+        "x1": 854.0,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Index Range",
+      "bbox": {
+        "x0": 1258.7,
+        "y0": 112.7,
+        "x1": 1347.1,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "0 - 100 pts",
+      "bbox": {
+        "x0": 1233.4,
+        "y0": 144.6,
+        "x1": 1372.4,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Grid Step = 10",
+      "bbox": {
+        "x0": 1255.4,
+        "y0": 183.3,
+        "x1": 1350.4,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "multi_line_main",
+      "text": "Division Performance Index Across Reporting Checkpoints",
+      "bbox": {
+        "x0": 281.6,
+        "y0": 238.0,
+        "x1": 838.6,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "multi_line_main",
+      "text": "Trace color, marker shape, and dash style from legend to curve",
+      "bbox": {
+        "x0": 354.9,
+        "y0": 269.0,
+        "x1": 765.3,
+        "y1": 283.1
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Opening Checkpoint Baseline",
+      "bbox": {
+        "x0": 1163.3,
+        "y0": 238.0,
+        "x1": 1444.3,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Portfolio",
+      "bbox": {
+        "x0": 1162.7,
+        "y0": 517.5,
+        "x1": 1220.7,
+        "y1": 530.5
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Jan Open",
+      "bbox": {
+        "x0": 1329.4,
+        "y0": 517.7,
+        "x1": 1390.4,
+        "y1": 530.2
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Target",
+      "bbox": {
+        "x0": 1450.3,
+        "y0": 517.7,
+        "x1": 1493.7,
+        "y1": 530.2
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "EMEA Cloud",
+      "bbox": {
+        "x0": 1155.7,
+        "y0": 549.8,
+        "x1": 1227.7,
+        "y1": 562.8
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "20",
+      "bbox": {
+        "x0": 1351.9,
+        "y0": 550.0,
+        "x1": 1367.9,
+        "y1": 562.5
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "75",
+      "bbox": {
+        "x0": 1464.0,
+        "y0": 550.0,
+        "x1": 1480.0,
+        "y1": 562.5
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "NA Enterprise",
+      "bbox": {
+        "x0": 1150.2,
+        "y0": 582.3,
+        "x1": 1233.2,
+        "y1": 594.8
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "70",
+      "bbox": {
+        "x0": 1351.9,
+        "y0": 582.3,
+        "x1": 1367.9,
+        "y1": 594.8
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "75",
+      "bbox": {
+        "x0": 1464.0,
+        "y0": 582.3,
+        "x1": 1480.0,
+        "y1": 594.8
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "APAC Core",
+      "bbox": {
+        "x0": 1161.4,
+        "y0": 614.6,
+        "x1": 1222.1,
+        "y1": 627.1
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "50",
+      "bbox": {
+        "x0": 1351.9,
+        "y0": 614.6,
+        "x1": 1367.9,
+        "y1": 627.1
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "75",
+      "bbox": {
+        "x0": 1464.0,
+        "y0": 614.6,
+        "x1": 1480.0,
+        "y1": 627.1
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Grid Storage",
+      "bbox": {
+        "x0": 1153.7,
+        "y0": 646.6,
+        "x1": 1229.7,
+        "y1": 659.6
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "40",
+      "bbox": {
+        "x0": 1351.9,
+        "y0": 646.9,
+        "x1": 1367.9,
+        "y1": 659.4
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "75",
+      "bbox": {
+        "x0": 1464.0,
+        "y0": 646.9,
+        "x1": 1480.0,
+        "y1": 659.4
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Edge Compute",
+      "bbox": {
+        "x0": 1146.7,
+        "y0": 678.9,
+        "x1": 1236.7,
+        "y1": 691.9
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "30",
+      "bbox": {
+        "x0": 1351.9,
+        "y0": 679.2,
+        "x1": 1367.9,
+        "y1": 691.7
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "75",
+      "bbox": {
+        "x0": 1464.0,
+        "y0": 679.2,
+        "x1": 1480.0,
+        "y1": 691.7
+      }
+    },
+    {
+      "panel_id": "baseline_table",
+      "text": "Initial Jan Reference Targets",
+      "bbox": {
+        "x0": 1213.5,
+        "y0": 272.1,
+        "x1": 1394.2,
+        "y1": 286.2
+      }
+    }
+  ]
+}

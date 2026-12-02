@@ -1,0 +1,35 @@
+{
+  "task_id": "dense_legend_series_tracing_tier_1_clean_s101_69b3386c",
+  "seed": 101,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_1_clean",
+  "capability_tested": "legend_to_series_value_read",
+  "image_path": "outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s101\\dense_legend_series_tracing_tier_1_clean_s101.png",
+  "question": "In the multi-line chart, find the line labeled 'LATAM Ops' in the legend. Trace that specific line to period 'Q1'25'. What is the Performance Index value for 'LATAM Ops' at 'Q1'25'? Read the value from the Y-axis.",
+  "answer_format_hint": "A single numeric value (integer)",
+  "reference_answer": 40.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 5.0,
+    "rel_tolerance": null,
+    "unit": "pts",
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "multi_line_main_line_1_pt_2_8"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 468.7,
+      "y0": 672.8,
+      "x1": 482.7,
+      "y1": 686.8
+    }
+  ],
+  "why_visual_required": "Must match a legend entry to a specific curve through color/marker/dash, then read its Y value at a specific X position.",
+  "real_world_impact": "Tracing the wrong line in a dense portfolio performance chart could misattribute gains or losses to the wrong investment fund.",
+  "dashboard_spec_path": "outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s101\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s101\\layout.json"
+}

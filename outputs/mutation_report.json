@@ -1,0 +1,8 @@
+{
+  "total_tasks": 108,
+  "total_mutants": 357,
+  "killed_mutants": 357,
+  "survived_mutants": 0,
+  "kill_rate": 1.0,
+  "survivors": []
+}

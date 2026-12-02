@@ -1,0 +1,244 @@
+{
+  "dashboard_id": "visual_anomaly_and_waterfall_tier_3_degraded_s105",
+  "seed": 105,
+  "family": "visual_anomaly_and_waterfall",
+  "tier": "tier_3_degraded",
+  "company_name": "Northstar Semi",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Northstar Semi — EBITDA Waterfall & Visual Flag Audit",
+  "subtitle": "H2 Quantitative Review | Pro-Forma Hatching & Red-Border Exception Review",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "terminal_dark",
+    "fig_bg": "#0B1120",
+    "panel_bg": "#111827",
+    "panel_border": "#334155",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "grid_color": "#1E293B",
+    "palette": [
+      "#38BDF8",
+      "#34D399",
+      "#FBBF24",
+      "#F87171",
+      "#A78BFA",
+      "#FB7185"
+    ],
+    "accent_alert": "#EF4444",
+    "accent_positive": "#10B981",
+    "accent_negative": "#F43F5E"
+  },
+  "degradation": {
+    "enabled": true,
+    "rotation_deg": 1.06,
+    "jpeg_quality": 63,
+    "blur_radius": 0.64,
+    "vignette_strength": 0.13,
+    "contrast_scale": 0.96,
+    "scan_noise_std": 2.74
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "EBITDA Bridge Audit Strip",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_start",
+          "title": "Starting EBITDA",
+          "display_value": "$140M",
+          "numeric_value": 140.0,
+          "unit": "$M",
+          "delta_text": "",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_end",
+          "title": "Reported Ending EBITDA",
+          "display_value": "$160M",
+          "numeric_value": 160.0,
+          "unit": "$M",
+          "delta_text": "",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_proforma",
+          "title": "Hatched Encoding",
+          "display_value": "Pro-Forma Adj.",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Visual Hatching",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_flag",
+          "title": "Red Outline Encoding",
+          "display_value": "Audit Flagged",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Requires Sign-off",
+          "status": "alert"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "waterfall_main",
+      "title": "EBITDA Variance Bridge ($M) — Visual Audit Status",
+      "subtitle": "Hatched (///) = Pro-Forma Unaudited | Thick Red Border = Audit Flagged Anomaly",
+      "chart_type": "waterfall_bridge",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Start EBITDA",
+        "Volume Mix",
+        "Pricing Power",
+        "FX Headwind",
+        "Cost Opt.",
+        "One-Time Tax",
+        "Restructuring",
+        "Reported End"
+      ],
+      "series": [
+        {
+          "series_id": "ebitda_bridge",
+          "name": "EBITDA Bridge ($M)",
+          "unit": "$M",
+          "values": [
+            140.0,
+            20.0,
+            -15.0,
+            40.0,
+            -30.0,
+            25.0,
+            -20.0,
+            160.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "waterfall_step",
+          "color": "#38BDF8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {
+            "4": [
+              "hatched"
+            ],
+            "5": [
+              "hatched"
+            ],
+            "6": [
+              "red_border"
+            ]
+          }
+        }
+      ],
+      "left_axis": {
+        "label": "EBITDA ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 250.0,
+        "tick_step": 40.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "title": "Bridge Driver Registry",
+      "subtitle": "Driver Deltas (Verify Visual Encoding on Chart)",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Driver",
+          "Signed Delta ($M)"
+        ],
+        "rows": [
+          [
+            "Volume Mix",
+            "+20M"
+          ],
+          [
+            "Pricing Power",
+            "-15M"
+          ],
+          [
+            "FX Headwind",
+            "+40M"
+          ],
+          [
+            "Cost Opt.",
+            "-30M"
+          ],
+          [
+            "One-Time Tax",
+            "+25M"
+          ],
+          [
+            "Restructuring",
+            "-20M"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "identify_red_flagged",
+    "start_val": 140.0,
+    "reported_end": 160.0,
+    "adjusted_end_excluding_hatched": 165.0,
+    "hatched_drivers": [
+      "Cost Opt.",
+      "One-Time Tax"
+    ],
+    "flagged_driver": "Restructuring",
+    "flagged_driver_delta": -20.0
+  }
+}

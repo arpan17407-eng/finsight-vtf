@@ -1,0 +1,207 @@
+{
+  "dashboard_id": "abstention_and_occlusion_tier_1_clean_s103",
+  "seed": 103,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_1_clean",
+  "company_name": "Aethelgard Capital",
+  "report_period": "Q4 2025 Board Pack",
+  "currency": "USD",
+  "title": "Aethelgard Capital — Data Sufficiency & Calibration Check",
+  "subtitle": "Q4 2025 Board Pack | Do Not Guess When Visual Evidence Is Obstructed",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "muted_print",
+    "fig_bg": "#FAF8F5",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#D6D3D1",
+    "text_primary": "#1C1917",
+    "text_muted": "#57534E",
+    "grid_color": "#E7E5E4",
+    "palette": [
+      "#2563EB",
+      "#EA580C",
+      "#16A34A",
+      "#9333EA",
+      "#DC2626",
+      "#0D9488"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#15803D",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Visual Evidence Sufficiency Gate",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_policy",
+          "title": "Reporting Rule",
+          "display_value": "Verify Visible Plot",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Never Extrapolate",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_period",
+          "title": "Target Horizon",
+          "display_value": "Q1'24 - Q1'25",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Q4 2025 Board Pack",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_scope",
+          "title": "Target Series",
+          "display_value": "Edge Compute",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Inspect Q4'24",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "occ_main",
+      "title": "Regional Margin Comparison (%)",
+      "subtitle": "Read target division value carefully; abstain if evidence is missing",
+      "chart_type": "multi_line",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        12
+      ],
+      "x_labels": [
+        "Q1'24",
+        "Q2'24",
+        "Q3'24",
+        "Q4'24",
+        "Q1'25"
+      ],
+      "series": [
+        {
+          "series_id": "s0",
+          "name": "EMEA Cloud",
+          "unit": "%",
+          "values": [
+            55.0,
+            45.0,
+            70.0,
+            25.0,
+            55.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#2563EB",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "s1",
+          "name": "Edge Compute",
+          "unit": "%",
+          "values": [
+            20.0,
+            25.0,
+            25.0,
+            40.0,
+            20.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#EA580C",
+          "linestyle": "-",
+          "marker": "s",
+          "point_flags": {}
+        },
+        {
+          "series_id": "s2",
+          "name": "LATAM Ops",
+          "unit": "%",
+          "values": [
+            55.0,
+            60.0,
+            55.0,
+            80.0,
+            60.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#16A34A",
+          "linestyle": "-",
+          "marker": "^",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Operating Margin (%)",
+        "unit": "%",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 100.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [
+        "s1",
+        "s2"
+      ],
+      "occlusion": {
+        "kind": "missing_legend_entry",
+        "target_panel_id": "occ_main",
+        "target_series_id": "s1",
+        "target_period_index": 3,
+        "box_frac": null,
+        "label_text": "Multiple Legend Entries Omitted"
+      }
+    }
+  ],
+  "ground_truth_notes": {
+    "should_abstain": true,
+    "occlusion_kind": "missing_legend_entry",
+    "target_period": "Q4'24",
+    "target_idx": 3,
+    "target_series_name": "Edge Compute",
+    "target_value": 40.0
+  }
+}

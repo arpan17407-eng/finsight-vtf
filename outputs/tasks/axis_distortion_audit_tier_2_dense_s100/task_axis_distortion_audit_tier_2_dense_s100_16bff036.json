@@ -1,0 +1,75 @@
+{
+  "task_id": "axis_distortion_audit_tier_2_dense_s100_16bff036",
+  "seed": 100,
+  "family": "axis_distortion_audit",
+  "tier": "tier_2_dense",
+  "capability_tested": "axis_distortion_detection_inverted",
+  "image_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s100\\axis_distortion_audit_tier_2_dense_s100.png",
+  "question": "Panel B uses an INVERTED Y-axis (0 at top, higher values toward bottom). Which category appears as the TALLEST bar visually, and what is its actual numeric value? Which category has the numerically HIGHEST cost? Are they the same? Answer with the category names and values.",
+  "answer_format_hint": "JSON with keys: visually_tallest_category, visually_tallest_value, numerically_highest_category, numerically_highest_value, same",
+  "reference_answer": {
+    "visually_tallest_category": "LATAM Ops",
+    "visually_tallest_value": 15.0,
+    "numerically_highest_category": "FinTech Core",
+    "numerically_highest_value": 65.0,
+    "same": false
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 4.0,
+    "rel_tolerance": 0.08,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "visually_tallest_category",
+      "visually_tallest_value",
+      "numerically_highest_category",
+      "numerically_highest_value",
+      "same"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "panel_b_trap_trap_series_bar_0_4",
+    "panel_b_trap_trap_series_bar_1_5",
+    "panel_b_trap_trap_series_bar_2_6",
+    "panel_b_trap_trap_series_bar_3_7",
+    "panel_b_trap_trap_series_bar_4_8"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 752.3,
+      "y0": 801.8,
+      "x1": 858.6,
+      "y1": 920.0
+    },
+    {
+      "x0": 908.6,
+      "y0": 644.1,
+      "x1": 1014.8,
+      "y1": 920.0
+    },
+    {
+      "x0": 1064.8,
+      "y0": 565.3,
+      "x1": 1171.0,
+      "y1": 920.0
+    },
+    {
+      "x0": 1221.0,
+      "y0": 407.6,
+      "x1": 1327.2,
+      "y1": 920.0
+    },
+    {
+      "x0": 1377.2,
+      "y0": 722.9,
+      "x1": 1483.4,
+      "y1": 920.0
+    }
+  ],
+  "why_visual_required": "The model must notice the non-standard axis (truncated/inverted/log) from visual cues and avoid the trap of equating bar height with numeric magnitude.",
+  "real_world_impact": "Misleading axes in earnings presentations can make small differences appear dramatic or conceal large disparities, leading stakeholders to wrong conclusions.",
+  "dashboard_spec_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s100\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s100\\layout.json"
+}

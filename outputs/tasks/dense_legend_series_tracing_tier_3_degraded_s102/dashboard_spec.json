@@ -1,0 +1,312 @@
+{
+  "dashboard_id": "dense_legend_series_tracing_tier_3_degraded_s102",
+  "seed": 102,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_3_degraded",
+  "company_name": "Vertex Robotics",
+  "report_period": "Risk Committee Deck",
+  "currency": "USD",
+  "title": "Vertex Robotics — Multi-Series Trajectory & Legend Attribution",
+  "subtitle": "Risk Committee Deck | Crossing Curve Disambiguation",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "slate_editorial",
+    "fig_bg": "#F1F5F9",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#94A3B8",
+    "text_primary": "#1E293B",
+    "text_muted": "#64748B",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#0F766E",
+      "#B45309",
+      "#4338CA",
+      "#BE123C",
+      "#15803D",
+      "#6D28D9"
+    ],
+    "accent_alert": "#B91C1C",
+    "accent_positive": "#047857",
+    "accent_negative": "#BE123C"
+  },
+  "degradation": {
+    "enabled": true,
+    "rotation_deg": -1.14,
+    "jpeg_quality": 71,
+    "blur_radius": 0.4,
+    "vignette_strength": 0.17,
+    "contrast_scale": 0.95,
+    "scan_noise_std": 2.85
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Multi-Series Performance Monitor",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_series_cnt",
+          "title": "Tracked Portfolios",
+          "display_value": "5 Series",
+          "numeric_value": 5.0,
+          "unit": "",
+          "delta_text": "Legend Matched",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_horizon",
+          "title": "Time Window",
+          "display_value": "Jan -> Aug",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "8 Checkpoints",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_scale",
+          "title": "Index Range",
+          "display_value": "0 - 100 pts",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Grid Step = 10",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "multi_line_main",
+      "title": "Division Performance Index Across Reporting Checkpoints",
+      "subtitle": "Trace color, marker shape, and dash style from legend to curve",
+      "chart_type": "multi_line",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "series": [
+        {
+          "series_id": "line_0",
+          "name": "NA Enterprise",
+          "unit": "idx",
+          "values": [
+            80.0,
+            85.0,
+            90.0,
+            65.0,
+            35.0,
+            90.0,
+            35.0,
+            70.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#0F766E",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_1",
+          "name": "Edge Compute",
+          "unit": "idx",
+          "values": [
+            20.0,
+            85.0,
+            55.0,
+            25.0,
+            20.0,
+            30.0,
+            75.0,
+            90.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#B45309",
+          "linestyle": "--",
+          "marker": "s",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_2",
+          "name": "Grid Storage",
+          "unit": "idx",
+          "values": [
+            70.0,
+            45.0,
+            20.0,
+            25.0,
+            55.0,
+            60.0,
+            90.0,
+            65.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#4338CA",
+          "linestyle": "-.",
+          "marker": "^",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_3",
+          "name": "Foundry Ops",
+          "unit": "idx",
+          "values": [
+            30.0,
+            20.0,
+            35.0,
+            65.0,
+            90.0,
+            80.0,
+            55.0,
+            25.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#BE123C",
+          "linestyle": ":",
+          "marker": "D",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_4",
+          "name": "EMEA Cloud",
+          "unit": "idx",
+          "values": [
+            60.0,
+            40.0,
+            75.0,
+            90.0,
+            75.0,
+            20.0,
+            20.0,
+            25.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#15803D",
+          "linestyle": "-",
+          "marker": "v",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Performance Index (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 105.0,
+        "tick_step": 10.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "lower left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "baseline_table",
+      "title": "Opening Checkpoint Baseline",
+      "subtitle": "Initial Jan Reference Targets",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Portfolio",
+          "Jan Open",
+          "Target"
+        ],
+        "rows": [
+          [
+            "NA Enterprise",
+            "80",
+            "75"
+          ],
+          [
+            "Edge Compute",
+            "20",
+            "75"
+          ],
+          [
+            "Grid Storage",
+            "70",
+            "75"
+          ],
+          [
+            "Foundry Ops",
+            "30",
+            "75"
+          ],
+          [
+            "EMEA Cloud",
+            "60",
+            "75"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "top3_rank",
+    "query_period": "Jun",
+    "query_idx": 5,
+    "ranked_top3": [
+      "NA Enterprise",
+      "Foundry Ops",
+      "Grid Storage"
+    ],
+    "target_series_name": "Foundry Ops",
+    "target_series_id": "line_3",
+    "target_series_value": 80.0
+  }
+}

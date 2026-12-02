@@ -1,0 +1,168 @@
+{
+  "dashboard_id": "abstention_and_occlusion_tier_1_clean_s102",
+  "seed": 102,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_1_clean",
+  "company_name": "Northstar Semi",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Northstar Semi — Data Sufficiency & Calibration Check",
+  "subtitle": "H2 Quantitative Review | Do Not Guess When Visual Evidence Is Obstructed",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "slate_editorial",
+    "fig_bg": "#F1F5F9",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#94A3B8",
+    "text_primary": "#1E293B",
+    "text_muted": "#64748B",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#0F766E",
+      "#B45309",
+      "#4338CA",
+      "#BE123C",
+      "#15803D",
+      "#6D28D9"
+    ],
+    "accent_alert": "#B91C1C",
+    "accent_positive": "#047857",
+    "accent_negative": "#BE123C"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Visual Evidence Sufficiency Gate",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_policy",
+          "title": "Reporting Rule",
+          "display_value": "Verify Visible Plot",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Never Extrapolate",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_period",
+          "title": "Target Horizon",
+          "display_value": "Q2'24 - Q2'25",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "H2 Quantitative Review",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_scope",
+          "title": "Target Series",
+          "display_value": "Net Revenue ($M)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Inspect Q1'25",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "occ_main",
+      "title": "Quarterly Net Revenue ($M)",
+      "subtitle": "Report exact value or ABSTAIN if visually obstructed / clipped",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        12
+      ],
+      "x_labels": [
+        "Q2'24",
+        "Q3'24",
+        "Q4'24",
+        "Q1'25",
+        "Q2'25"
+      ],
+      "series": [
+        {
+          "series_id": "rev_series",
+          "name": "Net Revenue ($M)",
+          "unit": "$M",
+          "values": [
+            130.0,
+            60.0,
+            100.0,
+            280.0,
+            130.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#0F766E",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Net Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 160.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": 160.0
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": {
+        "kind": "clipped_axis",
+        "target_panel_id": "occ_main",
+        "target_series_id": "rev_series",
+        "target_period_index": 3,
+        "box_frac": null,
+        "label_text": "Legend Overlay"
+      }
+    }
+  ],
+  "ground_truth_notes": {
+    "should_abstain": true,
+    "occlusion_kind": "clipped_axis",
+    "target_period": "Q1'25",
+    "target_idx": 3,
+    "target_series_name": "Net Revenue ($M)",
+    "target_value": 280.0
+  }
+}

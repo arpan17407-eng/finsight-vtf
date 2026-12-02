@@ -1,0 +1,539 @@
+{
+  "dashboard_id": "visual_anomaly_and_waterfall_tier_1_clean_s101",
+  "image_width": 1600,
+  "image_height": 1000,
+  "elements": [
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_0_0",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#0F766E",
+      "bbox": {
+        "x0": 138.2,
+        "y0": 583.7,
+        "x1": 207.9,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_1_1",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#047857",
+      "bbox": {
+        "x0": 267.2,
+        "y0": 520.6,
+        "x1": 336.9,
+        "y1": 583.7
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_2_2",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#BE123C",
+      "bbox": {
+        "x0": 396.2,
+        "y0": 520.6,
+        "x1": 465.9,
+        "y1": 552.2
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_3_3",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#047857",
+      "bbox": {
+        "x0": 525.2,
+        "y0": 468.1,
+        "x1": 594.9,
+        "y1": 552.2
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_4_4",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#BE123C",
+      "bbox": {
+        "x0": 654.3,
+        "y0": 468.1,
+        "x1": 723.9,
+        "y1": 541.6
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_5_5",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#047857",
+      "bbox": {
+        "x0": 783.3,
+        "y0": 499.6,
+        "x1": 853.0,
+        "y1": 541.6
+      }
+    },
+    {
+      "element_id": "waterfall_main_ebitda_bridge_bar_6_6",
+      "panel_id": "waterfall_main",
+      "kind": "bar",
+      "series_id": "ebitda_bridge",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#0F766E",
+      "bbox": {
+        "x0": 912.3,
+        "y0": 499.6,
+        "x1": 982.0,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_start",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Starting EBITDA: $160M",
+      "color_hex": null,
+      "bbox": {
+        "x0": 96.0,
+        "y0": 92.9,
+        "x1": 418.2,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_end",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Reported Ending EBITDA: $200M",
+      "color_hex": null,
+      "bbox": {
+        "x0": 463.3,
+        "y0": 92.9,
+        "x1": 785.4,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_proforma",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Hatched Encoding: Pro-Forma Adj.",
+      "color_hex": null,
+      "bbox": {
+        "x0": 830.6,
+        "y0": 92.9,
+        "x1": 1152.7,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_flag",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Red Outline Encoding: Audit Flagged",
+      "color_hex": null,
+      "bbox": {
+        "x0": 1197.8,
+        "y0": 92.9,
+        "x1": 1520.0,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "waterfall_main_legend_0",
+      "panel_id": "waterfall_main",
+      "kind": "legend_text",
+      "series_id": null,
+      "period_index": null,
+      "text": null,
+      "color_hex": null,
+      "bbox": {
+        "x0": 757.8,
+        "y0": 295.9,
+        "x1": 1017.7,
+        "y1": 341.1
+      }
+    }
+  ],
+  "ocr_tokens": [
+    {
+      "panel_id": "title",
+      "text": "Vertex Robotics — EBITDA Waterfall & Visual Flag Audit",
+      "bbox": {
+        "x0": 429.3,
+        "y0": 35.0,
+        "x1": 1170.7,
+        "y1": 59.3
+      }
+    },
+    {
+      "panel_id": "subtitle",
+      "text": "Q4 2025 Board Pack | Pro-Forma Hatching & Red-Border Exception Review",
+      "bbox": {
+        "x0": 487.0,
+        "y0": 62.0,
+        "x1": 1113.0,
+        "y1": 79.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Starting EBITDA",
+      "bbox": {
+        "x0": 200.7,
+        "y0": 112.7,
+        "x1": 313.5,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "$160M",
+      "bbox": {
+        "x0": 213.6,
+        "y0": 144.5,
+        "x1": 300.6,
+        "y1": 168.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Reported Ending EBITDA",
+      "bbox": {
+        "x0": 536.8,
+        "y0": 112.7,
+        "x1": 711.9,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "$200M",
+      "bbox": {
+        "x0": 580.9,
+        "y0": 144.5,
+        "x1": 667.9,
+        "y1": 168.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Hatched Encoding",
+      "bbox": {
+        "x0": 926.6,
+        "y0": 112.7,
+        "x1": 1056.6,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Pro-Forma Adj.",
+      "bbox": {
+        "x0": 894.1,
+        "y0": 144.6,
+        "x1": 1089.2,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Verify Visual Hatching",
+      "bbox": {
+        "x0": 919.5,
+        "y0": 183.3,
+        "x1": 1063.8,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Red Outline Encoding",
+      "bbox": {
+        "x0": 1282.7,
+        "y0": 112.7,
+        "x1": 1435.1,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Audit Flagged",
+      "bbox": {
+        "x0": 1268.4,
+        "y0": 144.6,
+        "x1": 1449.4,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Requires Sign-off",
+      "bbox": {
+        "x0": 1303.4,
+        "y0": 183.3,
+        "x1": 1414.4,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "EBITDA Variance Bridge ($M) — Visual Audit Status",
+      "bbox": {
+        "x0": 315.7,
+        "y0": 238.0,
+        "x1": 804.5,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "Hatched (///) = Pro-Forma Unaudited | Thick Red Border = Audit Flagged Anomaly",
+      "bbox": {
+        "x0": 296.0,
+        "y0": 269.0,
+        "x1": 824.2,
+        "y1": 283.1
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "160",
+      "bbox": {
+        "x0": 159.5,
+        "y0": 564.4,
+        "x1": 186.5,
+        "y1": 577.4
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "+30",
+      "bbox": {
+        "x0": 287.5,
+        "y0": 501.3,
+        "x1": 316.5,
+        "y1": 514.3
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "-15",
+      "bbox": {
+        "x0": 419.6,
+        "y0": 501.3,
+        "x1": 442.6,
+        "y1": 514.3
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "+40",
+      "bbox": {
+        "x0": 545.6,
+        "y0": 448.8,
+        "x1": 574.6,
+        "y1": 461.8
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "-35",
+      "bbox": {
+        "x0": 677.6,
+        "y0": 448.8,
+        "x1": 700.6,
+        "y1": 461.8
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "+20",
+      "bbox": {
+        "x0": 803.6,
+        "y0": 480.3,
+        "x1": 832.6,
+        "y1": 493.3
+      }
+    },
+    {
+      "panel_id": "waterfall_main",
+      "text": "200",
+      "bbox": {
+        "x0": 933.6,
+        "y0": 480.3,
+        "x1": 960.6,
+        "y1": 493.3
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Bridge Driver Registry",
+      "bbox": {
+        "x0": 1196.8,
+        "y0": 238.0,
+        "x1": 1410.8,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Driver",
+      "bbox": {
+        "x0": 1160.3,
+        "y0": 517.5,
+        "x1": 1202.3,
+        "y1": 530.5
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Signed Delta ($M)",
+      "bbox": {
+        "x0": 1336.5,
+        "y0": 517.5,
+        "x1": 1458.5,
+        "y1": 530.5
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Volume Mix",
+      "bbox": {
+        "x0": 1147.3,
+        "y0": 549.8,
+        "x1": 1215.3,
+        "y1": 562.8
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "+30M",
+      "bbox": {
+        "x0": 1379.5,
+        "y0": 550.0,
+        "x1": 1415.5,
+        "y1": 562.5
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Pricing Power",
+      "bbox": {
+        "x0": 1141.2,
+        "y0": 582.3,
+        "x1": 1221.5,
+        "y1": 594.8
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "-15M",
+      "bbox": {
+        "x0": 1382.5,
+        "y0": 582.3,
+        "x1": 1412.5,
+        "y1": 594.8
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "FX Headwind",
+      "bbox": {
+        "x0": 1141.8,
+        "y0": 614.4,
+        "x1": 1220.8,
+        "y1": 627.4
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "+40M",
+      "bbox": {
+        "x0": 1379.5,
+        "y0": 614.6,
+        "x1": 1415.5,
+        "y1": 627.1
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Cost Opt.",
+      "bbox": {
+        "x0": 1153.3,
+        "y0": 646.9,
+        "x1": 1209.3,
+        "y1": 659.4
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "-35M",
+      "bbox": {
+        "x0": 1382.5,
+        "y0": 646.9,
+        "x1": 1412.5,
+        "y1": 659.4
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "One-Time Tax",
+      "bbox": {
+        "x0": 1142.1,
+        "y0": 679.2,
+        "x1": 1220.5,
+        "y1": 691.7
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "+20M",
+      "bbox": {
+        "x0": 1379.5,
+        "y0": 679.2,
+        "x1": 1415.5,
+        "y1": 691.7
+      }
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "text": "Driver Deltas (Verify Visual Encoding on Chart)",
+      "bbox": {
+        "x0": 1152.1,
+        "y0": 272.1,
+        "x1": 1455.6,
+        "y1": 286.2
+      }
+    }
+  ]
+}

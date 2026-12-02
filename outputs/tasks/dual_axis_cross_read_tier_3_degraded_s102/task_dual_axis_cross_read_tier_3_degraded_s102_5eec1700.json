@@ -1,0 +1,56 @@
+{
+  "task_id": "dual_axis_cross_read_tier_3_degraded_s102_5eec1700",
+  "seed": 102,
+  "family": "dual_axis_cross_read",
+  "tier": "tier_3_degraded",
+  "capability_tested": "bar_height_comparison_and_subtraction",
+  "image_path": "outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s102\\dual_axis_cross_read_tier_3_degraded_s102.png",
+  "question": "From the bar chart (left axis, $M), determine the absolute difference in revenue between the highest-revenue period and the lowest-revenue period. Answer with a single number in $M.",
+  "answer_format_hint": "A single integer or decimal in $M (e.g., 120)",
+  "reference_answer": 220.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 25.0,
+    "rel_tolerance": null,
+    "unit": "$M",
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "dual_main_rev_bars_bar_0_0",
+    "dual_main_rev_bars_bar_3_3",
+    "dual_main_margin_line_pt_0_0",
+    "dual_main_margin_line_pt_3_3"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 138.2,
+      "y0": 743.4,
+      "x1": 196.5,
+      "y1": 920.0
+    },
+    {
+      "x0": 474.8,
+      "y0": 466.0,
+      "x1": 533.2,
+      "y1": 920.0
+    },
+    {
+      "x0": 160.4,
+      "y0": 676.5,
+      "x1": 174.4,
+      "y1": 690.5
+    },
+    {
+      "x0": 497.0,
+      "y0": 361.2,
+      "x1": 511.0,
+      "y1": 375.2
+    }
+  ],
+  "why_visual_required": "Requires scanning all bars to find the global max and min, reading their heights from the axis, and computing the difference.",
+  "real_world_impact": "Revenue volatility assessment errors could lead to under- or over-provisioning of capital reserves.",
+  "dashboard_spec_path": "outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s102\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s102\\layout.json"
+}

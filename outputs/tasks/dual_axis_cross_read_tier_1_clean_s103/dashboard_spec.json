@@ -1,0 +1,285 @@
+{
+  "dashboard_id": "dual_axis_cross_read_tier_1_clean_s103",
+  "seed": 103,
+  "family": "dual_axis_cross_read",
+  "tier": "tier_1_clean",
+  "company_name": "Aethelgard Capital",
+  "report_period": "Q4 2025 Board Pack",
+  "currency": "USD",
+  "title": "Aethelgard Capital — Revenue & Margin Dual-Axis Performance",
+  "subtitle": "Q4 2025 Board Pack | Multi-Scale Financial Reconciliation",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "muted_print",
+    "fig_bg": "#FAF8F5",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#D6D3D1",
+    "text_primary": "#1C1917",
+    "text_muted": "#57534E",
+    "grid_color": "#E7E5E4",
+    "palette": [
+      "#2563EB",
+      "#EA580C",
+      "#16A34A",
+      "#9333EA",
+      "#DC2626",
+      "#0D9488"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#15803D",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Executive Snapshot",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_rev",
+          "title": "Cumulative Revenue",
+          "display_value": "$1,380M",
+          "numeric_value": 1380.0,
+          "unit": "$M",
+          "delta_text": "+11.4% YoY",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_margin",
+          "title": "Mean Operating Margin",
+          "display_value": "21.7%",
+          "numeric_value": 21.7,
+          "unit": "%",
+          "delta_text": "Target 20%",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_periods",
+          "title": "Periods Tracked",
+          "display_value": "6 Periods",
+          "numeric_value": 6.0,
+          "unit": "",
+          "delta_text": "Q3'24 - Q4'25",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_cov",
+          "title": "Audit Threshold",
+          "display_value": "20% Margin",
+          "numeric_value": 20.0,
+          "unit": "%",
+          "delta_text": "Right Axis Reference",
+          "status": "warning"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "dual_main",
+      "title": "Quarterly Revenue ($M, Left) vs. Operating Margin (%, Right)",
+      "subtitle": "Bars map strictly to Left Axis ($M); Line & Target map strictly to Right Axis (%)",
+      "chart_type": "dual_axis_combo",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Q3'24",
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25",
+        "Q4'25"
+      ],
+      "series": [
+        {
+          "series_id": "rev_bars",
+          "name": "Gross Revenue ($M)",
+          "unit": "$M",
+          "values": [
+            160.0,
+            180.0,
+            320.0,
+            240.0,
+            260.0,
+            220.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#2563EB",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "margin_line",
+          "name": "Operating Margin (%)",
+          "unit": "%",
+          "values": [
+            28.0,
+            10.0,
+            22.0,
+            26.0,
+            24.0,
+            20.0
+          ],
+          "axis_side": "right",
+          "plot_kind": "line",
+          "color": "#16A34A",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Gross Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 500.0,
+        "tick_step": 50.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": {
+        "label": "Operating Margin (%)",
+        "unit": "%",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 32.0,
+        "tick_step": 4.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "thresholds": [
+        {
+          "label": "Target Margin (20%)",
+          "value": 20.0,
+          "axis_side": "right",
+          "color": "#DC2626",
+          "linestyle": "--"
+        }
+      ],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "regional_mix",
+      "title": "FY Mix by Division (% Share)",
+      "subtitle": "Annualized Revenue Allocation",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [
+        "LATAM Ops",
+        "NA Enterprise",
+        "Edge Compute",
+        "EMEA Cloud"
+      ],
+      "series": [
+        {
+          "series_id": "div_share",
+          "name": "Revenue Share (%)",
+          "unit": "%",
+          "values": [
+            21.0,
+            24.0,
+            28.0,
+            27.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#EA580C",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Share (%)",
+        "unit": "%",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 40.0,
+        "tick_step": 10.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "margin_at_peak_rev",
+    "periods": [
+      "Q3'24",
+      "Q4'24",
+      "Q1'25",
+      "Q2'25",
+      "Q3'25",
+      "Q4'25"
+    ],
+    "rev_vals": [
+      160.0,
+      180.0,
+      320.0,
+      240.0,
+      260.0,
+      220.0
+    ],
+    "margin_vals": [
+      28.0,
+      10.0,
+      22.0,
+      26.0,
+      24.0,
+      20.0
+    ],
+    "peak_rev_idx": 2,
+    "trough_rev_idx": 0,
+    "query_idx": 1,
+    "target_margin_thresh": 20.0
+  }
+}

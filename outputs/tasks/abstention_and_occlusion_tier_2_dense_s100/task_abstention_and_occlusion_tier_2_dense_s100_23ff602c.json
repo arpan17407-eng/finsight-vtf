@@ -1,0 +1,35 @@
+{
+  "task_id": "abstention_and_occlusion_tier_2_dense_s100_23ff602c",
+  "seed": 100,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_2_dense",
+  "capability_tested": "value_read_with_abstention_option",
+  "image_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s100\\abstention_and_occlusion_tier_2_dense_s100.png",
+  "question": "What is the exact value of 'Net Revenue ($M)' at period 'Q4'24'? If the value is not clearly visible, answer 'ABSTAIN'. Otherwise, provide the numeric value.",
+  "answer_format_hint": "A numeric value, or 'ABSTAIN' if not readable",
+  "reference_answer": 100.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 8.0,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "occ_main_rev_series_bar_2_2"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 616.6,
+      "y0": 525.9,
+      "x1": 771.5,
+      "y1": 920.0
+    }
+  ],
+  "why_visual_required": "The value is fully visible — the model should confidently read it without false abstention, testing calibration in both directions.",
+  "real_world_impact": "Over-abstaining (refusing to answer when data IS visible) delays clinical or financial decisions that depend on automated chart reading.",
+  "dashboard_spec_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s100\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s100\\layout.json"
+}

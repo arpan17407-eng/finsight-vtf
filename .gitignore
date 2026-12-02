@@ -1,0 +1,13 @@
+# Environment & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Generated artifacts (sample outputs can be selectively committed if desired)
+outputs/tmp/
+*.tmp
+outputs_test/
+manifest_run1.json
+*.zip

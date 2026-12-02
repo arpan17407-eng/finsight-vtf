@@ -1,0 +1,244 @@
+{
+  "dashboard_id": "visual_anomaly_and_waterfall_tier_3_degraded_s100",
+  "seed": 100,
+  "family": "visual_anomaly_and_waterfall",
+  "tier": "tier_3_degraded",
+  "company_name": "Boreal Freight Ltd",
+  "report_period": "FY2025 Audit",
+  "currency": "USD",
+  "title": "Boreal Freight Ltd — EBITDA Waterfall & Visual Flag Audit",
+  "subtitle": "FY2025 Audit | Pro-Forma Hatching & Red-Border Exception Review",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "institutional_light",
+    "fig_bg": "#F8FAFC",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#CBD5E1",
+    "text_primary": "#0F172A",
+    "text_muted": "#475569",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#1D4ED8",
+      "#059669",
+      "#D97706",
+      "#DC2626",
+      "#7C3AED",
+      "#0891B2"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#059669",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": true,
+    "rotation_deg": -0.97,
+    "jpeg_quality": 65,
+    "blur_radius": 0.56,
+    "vignette_strength": 0.17,
+    "contrast_scale": 0.93,
+    "scan_noise_std": 3.76
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "EBITDA Bridge Audit Strip",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_start",
+          "title": "Starting EBITDA",
+          "display_value": "$120M",
+          "numeric_value": 120.0,
+          "unit": "$M",
+          "delta_text": "",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_end",
+          "title": "Reported Ending EBITDA",
+          "display_value": "$140M",
+          "numeric_value": 140.0,
+          "unit": "$M",
+          "delta_text": "",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_proforma",
+          "title": "Hatched Encoding",
+          "display_value": "Pro-Forma Adj.",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Visual Hatching",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_flag",
+          "title": "Red Outline Encoding",
+          "display_value": "Audit Flagged",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Requires Sign-off",
+          "status": "alert"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "waterfall_main",
+      "title": "EBITDA Variance Bridge ($M) — Visual Audit Status",
+      "subtitle": "Hatched (///) = Pro-Forma Unaudited | Thick Red Border = Audit Flagged Anomaly",
+      "chart_type": "waterfall_bridge",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Start EBITDA",
+        "Volume Mix",
+        "Pricing Power",
+        "FX Headwind",
+        "Cost Opt.",
+        "One-Time Tax",
+        "Restructuring",
+        "Reported End"
+      ],
+      "series": [
+        {
+          "series_id": "ebitda_bridge",
+          "name": "EBITDA Bridge ($M)",
+          "unit": "$M",
+          "values": [
+            120.0,
+            40.0,
+            -30.0,
+            25.0,
+            -15.0,
+            40.0,
+            -40.0,
+            140.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "waterfall_step",
+          "color": "#1D4ED8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {
+            "2": [
+              "hatched"
+            ],
+            "3": [
+              "hatched"
+            ],
+            "4": [
+              "red_border"
+            ]
+          }
+        }
+      ],
+      "left_axis": {
+        "label": "EBITDA ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 250.0,
+        "tick_step": 40.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "wf_notes_table",
+      "title": "Bridge Driver Registry",
+      "subtitle": "Driver Deltas (Verify Visual Encoding on Chart)",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Driver",
+          "Signed Delta ($M)"
+        ],
+        "rows": [
+          [
+            "Volume Mix",
+            "+40M"
+          ],
+          [
+            "Pricing Power",
+            "-30M"
+          ],
+          [
+            "FX Headwind",
+            "+25M"
+          ],
+          [
+            "Cost Opt.",
+            "-15M"
+          ],
+          [
+            "One-Time Tax",
+            "+40M"
+          ],
+          [
+            "Restructuring",
+            "-40M"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "exclude_hatched",
+    "start_val": 120.0,
+    "reported_end": 140.0,
+    "adjusted_end_excluding_hatched": 145.0,
+    "hatched_drivers": [
+      "Pricing Power",
+      "FX Headwind"
+    ],
+    "flagged_driver": "Cost Opt.",
+    "flagged_driver_delta": -15.0
+  }
+}

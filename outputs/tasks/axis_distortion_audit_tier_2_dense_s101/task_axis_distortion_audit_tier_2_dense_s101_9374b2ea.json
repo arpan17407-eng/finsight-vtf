@@ -1,0 +1,73 @@
+{
+  "task_id": "axis_distortion_audit_tier_2_dense_s101_9374b2ea",
+  "seed": 101,
+  "family": "axis_distortion_audit",
+  "tier": "tier_2_dense",
+  "capability_tested": "axis_distortion_detection_log10",
+  "image_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s101\\axis_distortion_audit_tier_2_dense_s101.png",
+  "question": "Panel B uses a logarithmic (base 10) Y-axis. What is the actual ratio between the highest and lowest values? Does a bar that is visually 2x taller than another represent a value that is 2x larger? Report the highest value, lowest value, and their true ratio.",
+  "answer_format_hint": "JSON with keys: highest_value, lowest_value, true_ratio, visual_2x_equals_numeric_2x",
+  "reference_answer": {
+    "highest_value": 3000.0,
+    "lowest_value": 10.0,
+    "true_ratio": 300.0,
+    "visual_2x_equals_numeric_2x": "No"
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 4.0,
+    "rel_tolerance": 0.08,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "highest_value",
+      "lowest_value",
+      "true_ratio",
+      "visual_2x_equals_numeric_2x"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "panel_b_trap_trap_series_bar_0_4",
+    "panel_b_trap_trap_series_bar_1_5",
+    "panel_b_trap_trap_series_bar_2_6",
+    "panel_b_trap_trap_series_bar_3_7",
+    "panel_b_trap_trap_series_bar_4_8"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 752.3,
+      "y0": 687.1,
+      "x1": 858.6,
+      "y1": 920.0
+    },
+    {
+      "x0": 908.6,
+      "y0": 604.7,
+      "x1": 1014.8,
+      "y1": 920.0
+    },
+    {
+      "x0": 1064.8,
+      "y0": 529.5,
+      "x1": 1171.0,
+      "y1": 920.0
+    },
+    {
+      "x0": 1221.0,
+      "y0": 762.4,
+      "x1": 1327.2,
+      "y1": 920.0
+    },
+    {
+      "x0": 1377.2,
+      "y0": 371.8,
+      "x1": 1483.4,
+      "y1": 920.0
+    }
+  ],
+  "why_visual_required": "The model must notice the non-standard axis (truncated/inverted/log) from visual cues and avoid the trap of equating bar height with numeric magnitude.",
+  "real_world_impact": "Misleading axes in earnings presentations can make small differences appear dramatic or conceal large disparities, leading stakeholders to wrong conclusions.",
+  "dashboard_spec_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s101\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\axis_distortion_audit_tier_2_dense_s101\\layout.json"
+}

@@ -1,0 +1,228 @@
+{
+  "dashboard_id": "axis_distortion_audit_tier_2_dense_s102",
+  "seed": 102,
+  "family": "axis_distortion_audit",
+  "tier": "tier_2_dense",
+  "company_name": "Northstar Semi",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Northstar Semi — Multi-Panel Scale & Axis Integrity Audit",
+  "subtitle": "H2 Quantitative Review | Visual Proportion vs. True Numeric Scale",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "slate_editorial",
+    "fig_bg": "#F1F5F9",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#94A3B8",
+    "text_primary": "#1E293B",
+    "text_muted": "#64748B",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#0F766E",
+      "#B45309",
+      "#4338CA",
+      "#BE123C",
+      "#15803D",
+      "#6D28D9"
+    ],
+    "accent_alert": "#B91C1C",
+    "accent_positive": "#047857",
+    "accent_negative": "#BE123C"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Scale Calibration Overview",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_p1",
+          "title": "Panel A Scale",
+          "display_value": "Linear (0-100)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Zero Baseline",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_p2",
+          "title": "Panel B Mode",
+          "display_value": "Truncated Origin",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Axis Ticks",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_cats",
+          "title": "Units Audited",
+          "display_value": "5 Divisions",
+          "numeric_value": 5.0,
+          "unit": "",
+          "delta_text": "H2 Quantitative Review",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_a_clean",
+      "title": "Panel A: Benchmark Index (Standard Zero Baseline)",
+      "subtitle": "Linear 0-100 reference scale",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        5
+      ],
+      "x_labels": [
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25"
+      ],
+      "series": [
+        {
+          "series_id": "bench_idx",
+          "name": "Benchmark Score",
+          "unit": "pts",
+          "values": [
+            60.0,
+            80.0,
+            70.0,
+            90.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#0F766E",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Score (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 100.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_b_trap",
+      "title": "Panel B: Retention Rate (%)",
+      "subtitle": "Customer Retention by Unit (Note Y-axis baseline starts at 80%)",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        5,
+        8,
+        7
+      ],
+      "x_labels": [
+        "APAC Core",
+        "Grid Storage",
+        "Edge Compute",
+        "Foundry Ops",
+        "EMEA Cloud"
+      ],
+      "series": [
+        {
+          "series_id": "trap_series",
+          "name": "Retention Rate (%)",
+          "unit": "%",
+          "values": [
+            98.0,
+            94.0,
+            84.0,
+            88.0,
+            96.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#B45309",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Retention Rate (%)",
+        "unit": "%",
+        "scale_mode": "truncated_origin",
+        "vmin": 80.0,
+        "vmax": 100.0,
+        "tick_step": 4.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "trap_kind": "truncated_origin",
+    "cats": [
+      "APAC Core",
+      "Grid Storage",
+      "Edge Compute",
+      "Foundry Ops",
+      "EMEA Cloud"
+    ],
+    "vals": [
+      98.0,
+      94.0,
+      84.0,
+      88.0,
+      96.0
+    ],
+    "min_cat": "Edge Compute",
+    "min_val": 84.0,
+    "max_cat": "APAC Core",
+    "max_val": 98.0
+  }
+}

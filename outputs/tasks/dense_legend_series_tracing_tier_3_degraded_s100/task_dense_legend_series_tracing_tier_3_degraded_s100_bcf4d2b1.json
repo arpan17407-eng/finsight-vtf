@@ -1,0 +1,67 @@
+{
+  "task_id": "dense_legend_series_tracing_tier_3_degraded_s100_bcf4d2b1",
+  "seed": 100,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_3_degraded",
+  "capability_tested": "dense_legend_series_rank_attribution",
+  "image_path": "outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s100\\dense_legend_series_tracing_tier_3_degraded_s100.png",
+  "question": "Look at the multi-line chart. At period 'Apr', identify the top 3 lines by value (highest first). Match each line to its legend entry using color, marker shape, and dash style. List the 3 portfolio names in descending order of their value at 'Apr'.",
+  "answer_format_hint": "Ordered list of 3 portfolio names, highest value first",
+  "reference_answer": [
+    "APAC Core",
+    "EMEA Cloud",
+    "NA Enterprise"
+  ],
+  "verifier": {
+    "answer_type": "ordered_list",
+    "abs_tolerance": null,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "multi_line_main_line_0_pt_3_3",
+    "multi_line_main_line_1_pt_3_11",
+    "multi_line_main_line_2_pt_3_19",
+    "multi_line_main_line_3_pt_3_27",
+    "multi_line_main_line_4_pt_3_35"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 492.8,
+      "y0": 492.6,
+      "x1": 506.8,
+      "y1": 506.6
+    },
+    {
+      "x0": 492.8,
+      "y0": 732.8,
+      "x1": 506.8,
+      "y1": 746.8
+    },
+    {
+      "x0": 492.8,
+      "y0": 672.8,
+      "x1": 506.8,
+      "y1": 686.8
+    },
+    {
+      "x0": 492.8,
+      "y0": 432.6,
+      "x1": 506.8,
+      "y1": 446.6
+    },
+    {
+      "x0": 492.8,
+      "y0": 552.7,
+      "x1": 506.8,
+      "y1": 566.7
+    }
+  ],
+  "why_visual_required": "Multiple crossing lines with similar colors require tracing each curve through intersections and matching to legend entries by multiple visual attributes.",
+  "real_world_impact": "Misidentifying which portfolio line is which in dense performance charts could lead to wrong rebalancing decisions in asset management.",
+  "dashboard_spec_path": "outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s100\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s100\\layout.json"
+}

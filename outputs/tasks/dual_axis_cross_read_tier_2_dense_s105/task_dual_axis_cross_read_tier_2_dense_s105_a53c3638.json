@@ -1,0 +1,42 @@
+{
+  "task_id": "dual_axis_cross_read_tier_2_dense_s105_a53c3638",
+  "seed": 105,
+  "family": "dual_axis_cross_read",
+  "tier": "tier_2_dense",
+  "capability_tested": "dual_axis_cross_read_computation",
+  "image_path": "outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s105\\dual_axis_cross_read_tier_2_dense_s105.png",
+  "question": "The dual-axis chart shows Revenue ($M, left-axis bars) and Operating Margin (%, right-axis line). For Jun, read both values and compute the implied operating profit: Revenue × Margin / 100. Report the result in $M, rounded to 1 decimal.",
+  "answer_format_hint": "A number in $M rounded to 1 decimal (e.g., 42.5)",
+  "reference_answer": 78.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 8.0,
+    "rel_tolerance": null,
+    "unit": "$M",
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "dual_main_rev_bars_bar_5_5",
+    "dual_main_margin_line_pt_5_5"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 699.2,
+      "y0": 541.6,
+      "x1": 757.6,
+      "y1": 920.0
+    },
+    {
+      "x0": 721.4,
+      "y0": 400.6,
+      "x1": 735.4,
+      "y1": 414.6
+    }
+  ],
+  "why_visual_required": "Must read two values from two different axes at the same period and compute their product, requiring axis attribution and arithmetic.",
+  "real_world_impact": "Incorrect cross-axis calculation in financial dashboards could misrepresent profitability to board members or regulators.",
+  "dashboard_spec_path": "outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s105\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s105\\layout.json"
+}

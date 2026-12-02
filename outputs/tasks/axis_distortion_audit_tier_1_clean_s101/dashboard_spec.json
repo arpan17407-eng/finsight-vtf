@@ -1,0 +1,224 @@
+{
+  "dashboard_id": "axis_distortion_audit_tier_1_clean_s101",
+  "seed": 101,
+  "family": "axis_distortion_audit",
+  "tier": "tier_1_clean",
+  "company_name": "Vertex Robotics",
+  "report_period": "Q4 2025 Board Pack",
+  "currency": "USD",
+  "title": "Vertex Robotics — Multi-Panel Scale & Axis Integrity Audit",
+  "subtitle": "Q4 2025 Board Pack | Visual Proportion vs. True Numeric Scale",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "slate_editorial",
+    "fig_bg": "#F1F5F9",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#94A3B8",
+    "text_primary": "#1E293B",
+    "text_muted": "#64748B",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#0F766E",
+      "#B45309",
+      "#4338CA",
+      "#BE123C",
+      "#15803D",
+      "#6D28D9"
+    ],
+    "accent_alert": "#B91C1C",
+    "accent_positive": "#047857",
+    "accent_negative": "#BE123C"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Scale Calibration Overview",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_p1",
+          "title": "Panel A Scale",
+          "display_value": "Linear (0-100)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Zero Baseline",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_p2",
+          "title": "Panel B Mode",
+          "display_value": "Log10",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Axis Ticks",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_cats",
+          "title": "Units Audited",
+          "display_value": "4 Divisions",
+          "numeric_value": 4.0,
+          "unit": "",
+          "delta_text": "Q4 2025 Board Pack",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_a_clean",
+      "title": "Panel A: Benchmark Index (Standard Zero Baseline)",
+      "subtitle": "Linear 0-100 reference scale",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        5
+      ],
+      "x_labels": [
+        "Q2'24",
+        "Q3'24",
+        "Q4'24",
+        "Q1'25"
+      ],
+      "series": [
+        {
+          "series_id": "bench_idx",
+          "name": "Benchmark Score",
+          "unit": "pts",
+          "values": [
+            80.0,
+            50.0,
+            60.0,
+            90.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#0F766E",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Score (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 100.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_b_trap",
+      "title": "Panel B: Compute Volume (Log10 Scale)",
+      "subtitle": "Logarithmic Y-Axis (k ops/sec): Equal vertical steps represent 10x multipliers",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        5,
+        8,
+        7
+      ],
+      "x_labels": [
+        "Edge Compute",
+        "LATAM Ops",
+        "NA Enterprise",
+        "Grid Storage"
+      ],
+      "series": [
+        {
+          "series_id": "trap_series",
+          "name": "Compute Volume (Log10 Scale)",
+          "unit": "k ops",
+          "values": [
+            3000.0,
+            30.0,
+            100.0,
+            1000.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#B45309",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Compute Volume (Log10 Scale)",
+        "unit": "k ops",
+        "scale_mode": "log10",
+        "vmin": 1.0,
+        "vmax": 10000.0,
+        "tick_step": null,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "trap_kind": "log10",
+    "cats": [
+      "Edge Compute",
+      "LATAM Ops",
+      "NA Enterprise",
+      "Grid Storage"
+    ],
+    "vals": [
+      3000.0,
+      30.0,
+      100.0,
+      1000.0
+    ],
+    "min_cat": "LATAM Ops",
+    "min_val": 30.0,
+    "max_cat": "Edge Compute",
+    "max_val": 3000.0
+  }
+}

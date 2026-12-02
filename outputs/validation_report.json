@@ -1,0 +1,5919 @@
+{
+  "total": 108,
+  "passed": 108,
+  "failed": 0,
+  "counterfactual_checks": [
+    {
+      "family": "abstention_and_occlusion",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=23.82, answer_changed=True (90.0 -> ABSTAIN)"
+    },
+    {
+      "family": "axis_distortion_audit",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=18.38, answer_changed=True ({'visually_tallest_category': 'FinTech Core', 'visually_tallest_value': 15.0, 'numerically_highest_category': 'Foundry Ops', 'numerically_highest_value': 75.0, 'same': False} -> {'lowest_category': 'Edge Compute', 'lowest_value': 84.0, 'highest_category': 'LATAM Ops', 'highest_value': 98.0, 'true_pct_difference': 16.7, 'visual_matches_numeric': 'No'})"
+    },
+    {
+      "family": "cross_panel_reconciliation",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=16.35, answer_changed=True ({'discrepancy_found': False} -> {'discrepancy_found': True, 'period': \"Q4'25\", 'chart_total': 180.0, 'table_total': 240.0})"
+    },
+    {
+      "family": "dense_legend_series_tracing",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=3.54, answer_changed=True (['FinTech Core', 'Edge Compute', 'APAC Core'] -> 50.0)"
+    },
+    {
+      "family": "dual_axis_cross_read",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=7.92, answer_changed=True (26.0 -> 80.0)"
+    },
+    {
+      "family": "visual_anomaly_and_waterfall",
+      "gate_name": "visual_counterfactual",
+      "passed": true,
+      "score": 1.0,
+      "details": "pixel_MAD=6.43, answer_changed=True ({'hatched_drivers': ['Volume Mix', 'Cost Opt.'], 'adjusted_ebitda_excluding_hatched': 195.0} -> {'flagged_driver': 'Pricing Power', 'flagged_delta': -40.0})"
+    }
+  ],
+  "reports": [
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s100_fc661419",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s100\\abstention_and_occlusion_tier_1_clean_s100.png (68455 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 90.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 8 layout elements, 1 evidence regions, 13 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=23.82, answer_changed=True (90.0 -> ABSTAIN)"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s101_86dffd64",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s101\\abstention_and_occlusion_tier_1_clean_s101.png (82567 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 0.595,
+          "details": "legend_overlap: overlap_frac=0.20, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s102_19f7e231",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s102\\abstention_and_occlusion_tier_1_clean_s102.png (72939 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 128 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 9 layout elements, 2 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s103_3e4c0b2b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s103\\abstention_and_occlusion_tier_1_clean_s103.png (115119 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 206 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 136 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s104_3e7bf12c",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s104\\abstention_and_occlusion_tier_1_clean_s104.png (75989 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "redacted_stamp: overlap_frac=0.89, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_1_clean_s105_5b80c6c2",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_1_clean_s105\\abstention_and_occlusion_tier_1_clean_s105.png (79608 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 120.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 9 layout elements, 1 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s100_23ff602c",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s100\\abstention_and_occlusion_tier_2_dense_s100.png (70923 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 100.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 9 layout elements, 1 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s101_2002a7df",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s101\\abstention_and_occlusion_tier_2_dense_s101.png (83085 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 0.595,
+          "details": "legend_overlap: overlap_frac=0.20, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s102_32e033e0",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s102\\abstention_and_occlusion_tier_2_dense_s102.png (74813 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 128 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 10 layout elements, 2 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s103_1616000e",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s103\\abstention_and_occlusion_tier_2_dense_s103.png (121170 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 206 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 136 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 22 layout elements, 3 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s104_74e58e55",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s104\\abstention_and_occlusion_tier_2_dense_s104.png (78538 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "redacted_stamp: overlap_frac=0.84, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_2_dense_s105_53e19812",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_2_dense_s105\\abstention_and_occlusion_tier_2_dense_s105.png (81789 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 80.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 10 layout elements, 1 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s100_52e9d64b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s100\\abstention_and_occlusion_tier_3_degraded_s100.png (573662 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 70.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 9 layout elements, 1 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s101_96eafcea",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s101\\abstention_and_occlusion_tier_3_degraded_s101.png (510277 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 0.674,
+          "details": "legend_overlap: overlap_frac=0.27, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s102_49cf7ab0",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s102\\abstention_and_occlusion_tier_3_degraded_s102.png (589318 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 128 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 10 layout elements, 2 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s103_ae8615c4",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s103\\abstention_and_occlusion_tier_3_degraded_s103.png (523142 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 207 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 136 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 22 layout elements, 3 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s104_7ef4c45c",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s104\\abstention_and_occlusion_tier_3_degraded_s104.png (668147 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 210 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Valid ABSTAIN reference"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 130 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "redacted_stamp: overlap_frac=0.93, top_edge_covered=True"
+        }
+      ]
+    },
+    {
+      "task_id": "abstention_and_occlusion_tier_3_degraded_s105_f7d5a457",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s105\\abstention_and_occlusion_tier_3_degraded_s105.png (430044 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 157 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 90.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 131 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 10 layout elements, 1 evidence regions, 13 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s100_5ed087cc",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s100\\axis_distortion_audit_tier_1_clean_s100.png (87994 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=18.38, answer_changed=True ({'visually_tallest_category': 'FinTech Core', 'visually_tallest_value': 15.0, 'numerically_highest_category': 'Foundry Ops', 'numerically_highest_value': 75.0, 'same': False} -> {'lowest_category': 'Edge Compute', 'lowest_value': 84.0, 'highest_category': 'LATAM Ops', 'highest_value': 98.0, 'true_pct_difference': 16.7, 'visual_matches_numeric': 'No'})"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s101_145937bf",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s101\\axis_distortion_audit_tier_1_clean_s101.png (93696 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s102_bce18c28",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s102\\axis_distortion_audit_tier_1_clean_s102.png (84483 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s103_560b73b4",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s103\\axis_distortion_audit_tier_1_clean_s103.png (87883 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s104_4cf371bf",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s104\\axis_distortion_audit_tier_1_clean_s104.png (94223 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_1_clean_s105_73b7a0c1",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_1_clean_s105\\axis_distortion_audit_tier_1_clean_s105.png (85896 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 11 layout elements, 4 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s100_16bff036",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s100\\axis_distortion_audit_tier_2_dense_s100.png (89612 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s101_9374b2ea",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s101\\axis_distortion_audit_tier_2_dense_s101.png (95565 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s102_995b2a31",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s102\\axis_distortion_audit_tier_2_dense_s102.png (86333 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s103_2c84918b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s103\\axis_distortion_audit_tier_2_dense_s103.png (89518 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s104_ac2cb097",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s104\\axis_distortion_audit_tier_2_dense_s104.png (96484 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_2_dense_s105_28c0daa5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_2_dense_s105\\axis_distortion_audit_tier_2_dense_s105.png (86378 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s100_5dedb9ab",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s100\\axis_distortion_audit_tier_3_degraded_s100.png (629978 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s101_5ec91701",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s101\\axis_distortion_audit_tier_3_degraded_s101.png (611272 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s102_972ac156",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s102\\axis_distortion_audit_tier_3_degraded_s102.png (597700 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s103_55646eb5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s103\\axis_distortion_audit_tier_3_degraded_s103.png (543040 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 273 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 5 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s104_5fac7dcf",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s104\\axis_distortion_audit_tier_3_degraded_s104.png (796079 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 258 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "axis_distortion_audit_tier_3_degraded_s105_f70e88e9",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\axis_distortion_audit_tier_3_degraded_s105\\axis_distortion_audit_tier_3_degraded_s105.png (445373 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 347 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 6 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 151 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 5 evidence regions, 15 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s100_b1203d29",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s100\\cross_panel_reconciliation_tier_1_clean_s100.png (106014 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 12 evidence regions, 40 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=16.35, answer_changed=True ({'discrepancy_found': False} -> {'discrepancy_found': True, 'period': \"Q4'25\", 'chart_total': 180.0, 'table_total': 240.0})"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s101_2c11988f",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s101\\cross_panel_reconciliation_tier_1_clean_s101.png (104802 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 3 evidence regions, 40 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s102_a3f36c94",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s102\\cross_panel_reconciliation_tier_1_clean_s102.png (104019 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 3 evidence regions, 40 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s103_cd865e76",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s103\\cross_panel_reconciliation_tier_1_clean_s103.png (101077 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 3 evidence regions, 40 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s104_e049d702",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s104\\cross_panel_reconciliation_tier_1_clean_s104.png (100828 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 12 evidence regions, 40 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_1_clean_s105_07da7c5b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s105\\cross_panel_reconciliation_tier_1_clean_s105.png (105254 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 16 layout elements, 3 evidence regions, 40 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s100_879a6afa",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s100\\cross_panel_reconciliation_tier_2_dense_s100.png (110150 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 15 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s101_07ac21e2",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s101\\cross_panel_reconciliation_tier_2_dense_s101.png (109126 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s102_2bbf077e",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s102\\cross_panel_reconciliation_tier_2_dense_s102.png (108773 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s103_c3cc055b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s103\\cross_panel_reconciliation_tier_2_dense_s103.png (106436 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s104_61831463",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s104\\cross_panel_reconciliation_tier_2_dense_s104.png (106220 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 15 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_2_dense_s105_bf4011f1",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_2_dense_s105\\cross_panel_reconciliation_tier_2_dense_s105.png (109353 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s100_00c4f9e5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s100\\cross_panel_reconciliation_tier_3_degraded_s100.png (700434 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 15 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s101_5276f249",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s101\\cross_panel_reconciliation_tier_3_degraded_s101.png (599621 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s102_ef3e1eb7",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s102\\cross_panel_reconciliation_tier_3_degraded_s102.png (715295 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s103_e2914df9",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s103\\cross_panel_reconciliation_tier_3_degraded_s103.png (604160 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s104_2b3e3ac6",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s104\\cross_panel_reconciliation_tier_3_degraded_s104.png (788471 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 201 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 1 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 15 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "cross_panel_reconciliation_tier_3_degraded_s105_e90ef836",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\cross_panel_reconciliation_tier_3_degraded_s105\\cross_panel_reconciliation_tier_3_degraded_s105.png (524298 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 397 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 4 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 138 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 19 layout elements, 3 evidence regions, 45 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s100_5315e169",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s100\\dense_legend_series_tracing_tier_1_clean_s100.png (155923 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 252 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 4 evidence regions, 30 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=3.54, answer_changed=True (['FinTech Core', 'Edge Compute', 'APAC Core'] -> 50.0)"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s101_69b3386c",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s101\\dense_legend_series_tracing_tier_1_clean_s101.png (169487 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 213 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 40.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 1 evidence regions, 30 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s102_c9a8cb71",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s102\\dense_legend_series_tracing_tier_1_clean_s102.png (161562 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 252 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 4 evidence regions, 30 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s103_50177737",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s103\\dense_legend_series_tracing_tier_1_clean_s103.png (168115 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 215 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 80.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 1 evidence regions, 30 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s104_d028bc41",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s104\\dense_legend_series_tracing_tier_1_clean_s104.png (169423 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 252 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 4 evidence regions, 30 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_1_clean_s105_e9437a16",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_1_clean_s105\\dense_legend_series_tracing_tier_1_clean_s105.png (157867 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 219 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 80.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 28 layout elements, 1 evidence regions, 30 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s100_a32036b6",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s100\\dense_legend_series_tracing_tier_2_dense_s100.png (194416 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s101_c07bbc21",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s101\\dense_legend_series_tracing_tier_2_dense_s101.png (193973 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 215 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 30.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s102_042beae2",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s102\\dense_legend_series_tracing_tier_2_dense_s102.png (194053 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s103_1b327631",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s103\\dense_legend_series_tracing_tier_2_dense_s103.png (199914 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 211 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 70.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s104_c37a3aa5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s104\\dense_legend_series_tracing_tier_2_dense_s104.png (190534 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_2_dense_s105_ab9812c9",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s105\\dense_legend_series_tracing_tier_2_dense_s105.png (194784 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 215 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 60.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s100_bcf4d2b1",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s100\\dense_legend_series_tracing_tier_3_degraded_s100.png (797725 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s101_8c7b55dc",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s101\\dense_legend_series_tracing_tier_3_degraded_s101.png (763930 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 217 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 60.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s102_77333391",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s102\\dense_legend_series_tracing_tier_3_degraded_s102.png (847657 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s103_32b5ea82",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s103\\dense_legend_series_tracing_tier_3_degraded_s103.png (743727 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 215 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 70.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s104_a444352f",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s104\\dense_legend_series_tracing_tier_3_degraded_s104.png (873977 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 248 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "List ref with 3 items"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 154 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 5 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dense_legend_series_tracing_tier_3_degraded_s105_d7453bb1",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dense_legend_series_tracing_tier_3_degraded_s105\\dense_legend_series_tracing_tier_3_degraded_s105.png (671480 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 213 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 80.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 44 layout elements, 1 evidence regions, 33 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s100_af8c528f",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s100\\dual_axis_cross_read_tier_1_clean_s100.png (141750 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 26.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 2 evidence regions, 18 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=7.92, answer_changed=True (26.0 -> 80.0)"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s101_72fc23d9",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s101\\dual_axis_cross_read_tier_1_clean_s101.png (141317 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 238 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 56.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 133 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s102_6821f3ae",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s102\\dual_axis_cross_read_tier_1_clean_s102.png (146780 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 14.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s103_6541577d",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s103\\dual_axis_cross_read_tier_1_clean_s103.png (142547 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 22.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s104_19550013",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s104\\dual_axis_cross_read_tier_1_clean_s104.png (141717 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 238 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 31.2"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 133 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_1_clean_s105_f28c97e2",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s105\\dual_axis_cross_read_tier_1_clean_s105.png (146524 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 240.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 21 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s100_46fa11b2",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s100\\dual_axis_cross_read_tier_2_dense_s100.png (143548 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 220.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s101_0b8505fa",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s101\\dual_axis_cross_read_tier_2_dense_s101.png (141463 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 10.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s102_34af3c96",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s102\\dual_axis_cross_read_tier_2_dense_s102.png (148067 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 24.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s103_d6080607",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s103\\dual_axis_cross_read_tier_2_dense_s103.png (142562 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 260.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s104_3b592c54",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s104\\dual_axis_cross_read_tier_2_dense_s104.png (148112 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 300.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_2_dense_s105_a53c3638",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_2_dense_s105\\dual_axis_cross_read_tier_2_dense_s105.png (145980 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 236 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 78.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 133 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s100_64117d0a",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s100\\dual_axis_cross_read_tier_3_degraded_s100.png (835088 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 236 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 56.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 133 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s101_8993f423",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s101\\dual_axis_cross_read_tier_3_degraded_s101.png (706321 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 20.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s102_5eec1700",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s102\\dual_axis_cross_read_tier_3_degraded_s102.png (793915 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 220.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s103_6c6fc62b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s103\\dual_axis_cross_read_tier_3_degraded_s103.png (744380 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 181 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 320.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 125 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 4 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s104_c7445451",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s104\\dual_axis_cross_read_tier_3_degraded_s104.png (894979 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 326 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 12.0"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 164 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "dual_axis_cross_read_tier_3_degraded_s105_03ba39e5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\dual_axis_cross_read_tier_3_degraded_s105\\dual_axis_cross_read_tier_3_degraded_s105.png (628509 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 236 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Numeric ref: 79.2"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 133 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 25 layout elements, 2 evidence regions, 18 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s100_6434899b",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s100\\visual_anomaly_and_waterfall_tier_1_clean_s100.png (121466 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        },
+        {
+          "gate_name": "visual_counterfactual",
+          "passed": true,
+          "score": 1.0,
+          "details": "pixel_MAD=6.43, answer_changed=True ({'hatched_drivers': ['Volume Mix', 'Cost Opt.'], 'adjusted_ebitda_excluding_hatched': 195.0} -> {'flagged_driver': 'Pricing Power', 'flagged_delta': -40.0})"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s101_4954b3c8",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s101\\visual_anomaly_and_waterfall_tier_1_clean_s101.png (120704 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s102_20a072b3",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s102\\visual_anomaly_and_waterfall_tier_1_clean_s102.png (119795 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s103_c8bcaaa9",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s103\\visual_anomaly_and_waterfall_tier_1_clean_s103.png (118595 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s104_29025f80",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s104\\visual_anomaly_and_waterfall_tier_1_clean_s104.png (120940 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s105_e1ff2ea7",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s105\\visual_anomaly_and_waterfall_tier_1_clean_s105.png (120459 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 12 layout elements, 7 evidence regions, 35 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s100_6ae3c6a4",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s100\\visual_anomaly_and_waterfall_tier_2_dense_s100.png (125760 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s101_94c47a46",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s101\\visual_anomaly_and_waterfall_tier_2_dense_s101.png (126106 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s102_dded41b5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s102\\visual_anomaly_and_waterfall_tier_2_dense_s102.png (123907 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s103_954837e7",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s103\\visual_anomaly_and_waterfall_tier_2_dense_s103.png (122317 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s104_99b5c220",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s104\\visual_anomaly_and_waterfall_tier_2_dense_s104.png (125431 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_2_dense_s105_16c530f5",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_2_dense_s105\\visual_anomaly_and_waterfall_tier_2_dense_s105.png (123022 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s100_3873f481",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s100\\visual_anomaly_and_waterfall_tier_3_degraded_s100.png (659043 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s101_7f2e3650",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s101\\visual_anomaly_and_waterfall_tier_3_degraded_s101.png (578614 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s102_9d686444",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s102\\visual_anomaly_and_waterfall_tier_3_degraded_s102.png (668702 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=14.63:1, min_palette/panel=5.02:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s103_c6f92bde",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s103\\visual_anomaly_and_waterfall_tier_3_degraded_s103.png (564201 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.49:1, min_palette/panel=3.30:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s104_769a6317",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s104\\visual_anomaly_and_waterfall_tier_3_degraded_s104.png (735051 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 305 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 120 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=17.85:1, min_palette/panel=3.19:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    },
+    {
+      "task_id": "visual_anomaly_and_waterfall_tier_3_degraded_s105_066d243d",
+      "passed": true,
+      "gates": [
+        {
+          "gate_name": "image_file_exists",
+          "passed": true,
+          "score": 1.0,
+          "details": "Image at outputs\\tasks\\visual_anomaly_and_waterfall_tier_3_degraded_s105\\visual_anomaly_and_waterfall_tier_3_degraded_s105.png (498404 bytes)"
+        },
+        {
+          "gate_name": "image_resolution",
+          "passed": true,
+          "score": 1.0,
+          "details": "1600x1000 px (expected 1600x1000)"
+        },
+        {
+          "gate_name": "question_min_length",
+          "passed": true,
+          "score": 1.0,
+          "details": "Question length: 163 chars"
+        },
+        {
+          "gate_name": "answer_non_trivial",
+          "passed": true,
+          "score": 1.0,
+          "details": "Structured ref with 2 keys"
+        },
+        {
+          "gate_name": "oracle_self_check",
+          "passed": true,
+          "score": 1.0,
+          "details": "Oracle score=1.0"
+        },
+        {
+          "gate_name": "visual_necessity_documented",
+          "passed": true,
+          "score": 1.0,
+          "details": "Rationale length: 100 chars"
+        },
+        {
+          "gate_name": "theme_wcag_contrast",
+          "passed": true,
+          "score": 1.0,
+          "details": "text/panel=16.96:1, min_palette/panel=6.41:1"
+        },
+        {
+          "gate_name": "layout_and_occlusion",
+          "passed": true,
+          "score": 1.0,
+          "details": "Verified 13 layout elements, 8 evidence regions, 38 OCR tokens"
+        }
+      ]
+    }
+  ]
+}

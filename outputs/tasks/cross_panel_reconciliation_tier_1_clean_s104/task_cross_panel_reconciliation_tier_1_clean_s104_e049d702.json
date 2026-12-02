@@ -1,0 +1,116 @@
+{
+  "task_id": "cross_panel_reconciliation_tier_1_clean_s104_e049d702",
+  "seed": 104,
+  "family": "cross_panel_reconciliation",
+  "tier": "tier_1_clean",
+  "capability_tested": "cross_panel_chart_table_reconciliation",
+  "image_path": "outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s104\\cross_panel_reconciliation_tier_1_clean_s104.png",
+  "question": "Compare the stacked bar chart (left panel) with the filed ledger table (right panel). For each period, does the total stacked bar height match the table's 'Reported Total'? Are there any discrepancies?",
+  "answer_format_hint": "JSON with 'discrepancy_found' (bool). If true, include 'period', 'chart_total', 'table_total'.",
+  "reference_answer": {
+    "discrepancy_found": false
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 25.0,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "discrepancy_found"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "stacked_chart_seg_0_bar_0_0",
+    "stacked_chart_seg_0_bar_1_1",
+    "stacked_chart_seg_0_bar_2_2",
+    "stacked_chart_seg_0_bar_3_3",
+    "stacked_chart_seg_1_bar_0_4",
+    "stacked_chart_seg_1_bar_1_5",
+    "stacked_chart_seg_1_bar_2_6",
+    "stacked_chart_seg_1_bar_3_7",
+    "stacked_chart_seg_2_bar_0_8",
+    "stacked_chart_seg_2_bar_1_9",
+    "stacked_chart_seg_2_bar_2_10",
+    "stacked_chart_seg_2_bar_3_11"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 132.6,
+      "y0": 793.9,
+      "x1": 240.6,
+      "y1": 920.0
+    },
+    {
+      "x0": 340.3,
+      "y0": 844.3,
+      "x1": 448.3,
+      "y1": 920.0
+    },
+    {
+      "x0": 548.0,
+      "y0": 793.9,
+      "x1": 656.0,
+      "y1": 920.0
+    },
+    {
+      "x0": 755.7,
+      "y0": 819.1,
+      "x1": 863.7,
+      "y1": 920.0
+    },
+    {
+      "x0": 132.6,
+      "y0": 667.8,
+      "x1": 240.6,
+      "y1": 793.9
+    },
+    {
+      "x0": 340.3,
+      "y0": 743.4,
+      "x1": 448.3,
+      "y1": 844.3
+    },
+    {
+      "x0": 548.0,
+      "y0": 693.0,
+      "x1": 656.0,
+      "y1": 793.9
+    },
+    {
+      "x0": 755.7,
+      "y0": 617.3,
+      "x1": 863.7,
+      "y1": 819.1
+    },
+    {
+      "x0": 132.6,
+      "y0": 466.0,
+      "x1": 240.6,
+      "y1": 667.8
+    },
+    {
+      "x0": 340.3,
+      "y0": 667.8,
+      "x1": 448.3,
+      "y1": 743.4
+    },
+    {
+      "x0": 548.0,
+      "y0": 541.6,
+      "x1": 656.0,
+      "y1": 693.0
+    },
+    {
+      "x0": 755.7,
+      "y0": 440.8,
+      "x1": 863.7,
+      "y1": 617.3
+    }
+  ],
+  "why_visual_required": "The model must read bar heights from a stacked chart and compare them against a companion table, requiring cross-panel visual integration.",
+  "real_world_impact": "Undetected discrepancies between visual reports and filed ledger data can allow accounting errors or fraud to pass board review.",
+  "dashboard_spec_path": "outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s104\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\cross_panel_reconciliation_tier_1_clean_s104\\layout.json"
+}

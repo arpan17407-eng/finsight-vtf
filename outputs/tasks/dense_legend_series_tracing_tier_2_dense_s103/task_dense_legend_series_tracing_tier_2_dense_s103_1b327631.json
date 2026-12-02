@@ -1,0 +1,35 @@
+{
+  "task_id": "dense_legend_series_tracing_tier_2_dense_s103_1b327631",
+  "seed": 103,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_2_dense",
+  "capability_tested": "legend_to_series_value_read",
+  "image_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s103\\dense_legend_series_tracing_tier_2_dense_s103.png",
+  "question": "In the multi-line chart, find the line labeled 'EMEA Cloud' in the legend. Trace that specific line to period 'Jun'. What is the Performance Index value for 'EMEA Cloud' at 'Jun'? Read the value from the Y-axis.",
+  "answer_format_hint": "A single numeric value (integer)",
+  "reference_answer": 70.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 5.0,
+    "rel_tolerance": null,
+    "unit": "pts",
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "multi_line_main_line_0_pt_5_5"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 733.9,
+      "y0": 492.6,
+      "x1": 747.9,
+      "y1": 506.6
+    }
+  ],
+  "why_visual_required": "Must match a legend entry to a specific curve through color/marker/dash, then read its Y value at a specific X position.",
+  "real_world_impact": "Tracing the wrong line in a dense portfolio performance chart could misattribute gains or losses to the wrong investment fund.",
+  "dashboard_spec_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s103\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dense_legend_series_tracing_tier_2_dense_s103\\layout.json"
+}

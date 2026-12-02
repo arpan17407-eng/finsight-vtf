@@ -1,0 +1,312 @@
+{
+  "dashboard_id": "dense_legend_series_tracing_tier_3_degraded_s103",
+  "seed": 103,
+  "family": "dense_legend_series_tracing",
+  "tier": "tier_3_degraded",
+  "company_name": "Aethelgard Capital",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Aethelgard Capital — Multi-Series Trajectory & Legend Attribution",
+  "subtitle": "H2 Quantitative Review | Crossing Curve Disambiguation",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "muted_print",
+    "fig_bg": "#FAF8F5",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#D6D3D1",
+    "text_primary": "#1C1917",
+    "text_muted": "#57534E",
+    "grid_color": "#E7E5E4",
+    "palette": [
+      "#2563EB",
+      "#EA580C",
+      "#16A34A",
+      "#9333EA",
+      "#DC2626",
+      "#0D9488"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#15803D",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": true,
+    "rotation_deg": 1.35,
+    "jpeg_quality": 66,
+    "blur_radius": 0.56,
+    "vignette_strength": 0.19,
+    "contrast_scale": 0.96,
+    "scan_noise_std": 3.44
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Multi-Series Performance Monitor",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_series_cnt",
+          "title": "Tracked Portfolios",
+          "display_value": "5 Series",
+          "numeric_value": 5.0,
+          "unit": "",
+          "delta_text": "Legend Matched",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_horizon",
+          "title": "Time Window",
+          "display_value": "Jan -> Aug",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "8 Checkpoints",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_scale",
+          "title": "Index Range",
+          "display_value": "0 - 100 pts",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Grid Step = 10",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "multi_line_main",
+      "title": "Division Performance Index Across Reporting Checkpoints",
+      "subtitle": "Trace color, marker shape, and dash style from legend to curve",
+      "chart_type": "multi_line",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "series": [
+        {
+          "series_id": "line_0",
+          "name": "EMEA Cloud",
+          "unit": "idx",
+          "values": [
+            60.0,
+            85.0,
+            90.0,
+            65.0,
+            35.0,
+            20.0,
+            20.0,
+            70.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#2563EB",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_1",
+          "name": "LATAM Ops",
+          "unit": "idx",
+          "values": [
+            60.0,
+            85.0,
+            55.0,
+            25.0,
+            20.0,
+            45.0,
+            90.0,
+            90.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#EA580C",
+          "linestyle": "--",
+          "marker": "s",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_2",
+          "name": "NA Enterprise",
+          "unit": "idx",
+          "values": [
+            40.0,
+            45.0,
+            20.0,
+            25.0,
+            55.0,
+            85.0,
+            30.0,
+            65.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#16A34A",
+          "linestyle": "-.",
+          "marker": "^",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_3",
+          "name": "FinTech Core",
+          "unit": "idx",
+          "values": [
+            30.0,
+            20.0,
+            35.0,
+            65.0,
+            90.0,
+            85.0,
+            80.0,
+            25.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#9333EA",
+          "linestyle": ":",
+          "marker": "D",
+          "point_flags": {}
+        },
+        {
+          "series_id": "line_4",
+          "name": "Grid Storage",
+          "unit": "idx",
+          "values": [
+            70.0,
+            40.0,
+            75.0,
+            90.0,
+            75.0,
+            45.0,
+            70.0,
+            25.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "line",
+          "color": "#DC2626",
+          "linestyle": "-",
+          "marker": "v",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Performance Index (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 105.0,
+        "tick_step": 10.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper right",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "baseline_table",
+      "title": "Opening Checkpoint Baseline",
+      "subtitle": "Initial Jan Reference Targets",
+      "chart_type": "summary_table",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": {
+        "headers": [
+          "Portfolio",
+          "Jan Open",
+          "Target"
+        ],
+        "rows": [
+          [
+            "EMEA Cloud",
+            "60",
+            "75"
+          ],
+          [
+            "LATAM Ops",
+            "60",
+            "75"
+          ],
+          [
+            "NA Enterprise",
+            "40",
+            "75"
+          ],
+          [
+            "FinTech Core",
+            "30",
+            "75"
+          ],
+          [
+            "Grid Storage",
+            "70",
+            "75"
+          ]
+        ],
+        "highlight_cells": []
+      },
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "series_value_at_period",
+    "query_period": "Jul",
+    "query_idx": 6,
+    "ranked_top3": [
+      "LATAM Ops",
+      "FinTech Core",
+      "Grid Storage"
+    ],
+    "target_series_name": "Grid Storage",
+    "target_series_id": "line_4",
+    "target_series_value": 70.0
+  }
+}

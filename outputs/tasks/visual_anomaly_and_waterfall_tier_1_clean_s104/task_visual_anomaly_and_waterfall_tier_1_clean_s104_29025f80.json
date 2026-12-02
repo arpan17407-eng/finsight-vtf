@@ -1,0 +1,86 @@
+{
+  "task_id": "visual_anomaly_and_waterfall_tier_1_clean_s104_29025f80",
+  "seed": 104,
+  "family": "visual_anomaly_and_waterfall",
+  "tier": "tier_1_clean",
+  "capability_tested": "waterfall_visual_encoding_filter_and_recompute",
+  "image_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s104\\visual_anomaly_and_waterfall_tier_1_clean_s104.png",
+  "question": "The EBITDA waterfall bridge chart uses hatched (////) bars to mark 'Pro-Forma / Unaudited' adjustments. Identify ALL hatched bars by their driver name. Then re-calculate the ending EBITDA by EXCLUDING those hatched adjustments (starting from $140M). Report the driver names and the adjusted ending EBITDA.",
+  "answer_format_hint": "JSON with 'hatched_drivers' (list of names) and 'adjusted_ebitda_excluding_hatched' (number in $M)",
+  "reference_answer": {
+    "hatched_drivers": [
+      "Volume Mix",
+      "Pricing Power"
+    ],
+    "adjusted_ebitda_excluding_hatched": 135.0
+  },
+  "verifier": {
+    "answer_type": "structured_json",
+    "abs_tolerance": 5.0,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [
+      "hatched_drivers",
+      "adjusted_ebitda_excluding_hatched"
+    ],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "waterfall_main_ebitda_bridge_bar_0_0",
+    "waterfall_main_ebitda_bridge_bar_1_1",
+    "waterfall_main_ebitda_bridge_bar_2_2",
+    "waterfall_main_ebitda_bridge_bar_3_3",
+    "waterfall_main_ebitda_bridge_bar_4_4",
+    "waterfall_main_ebitda_bridge_bar_5_5",
+    "waterfall_main_ebitda_bridge_bar_6_6"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 138.2,
+      "y0": 566.9,
+      "x1": 207.9,
+      "y1": 920.0
+    },
+    {
+      "x0": 267.2,
+      "y0": 491.2,
+      "x1": 336.9,
+      "y1": 566.9
+    },
+    {
+      "x0": 396.2,
+      "y0": 491.2,
+      "x1": 465.9,
+      "y1": 554.3
+    },
+    {
+      "x0": 525.2,
+      "y0": 516.4,
+      "x1": 594.9,
+      "y1": 554.3
+    },
+    {
+      "x0": 654.3,
+      "y0": 516.4,
+      "x1": 723.9,
+      "y1": 617.3
+    },
+    {
+      "x0": 783.3,
+      "y0": 566.9,
+      "x1": 853.0,
+      "y1": 617.3
+    },
+    {
+      "x0": 912.3,
+      "y0": 566.9,
+      "x1": 982.0,
+      "y1": 920.0
+    }
+  ],
+  "why_visual_required": "Must distinguish hatched bar fill pattern from solid bars, read their labels and values, and recompute the bridge total.",
+  "real_world_impact": "Failing to identify pro-forma adjustments in EBITDA bridges can overstate earnings quality in M&A due diligence.",
+  "dashboard_spec_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s104\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\visual_anomaly_and_waterfall_tier_1_clean_s104\\layout.json"
+}

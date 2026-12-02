@@ -1,0 +1,297 @@
+{
+  "dashboard_id": "dual_axis_cross_read_tier_2_dense_s105",
+  "seed": 105,
+  "family": "dual_axis_cross_read",
+  "tier": "tier_2_dense",
+  "company_name": "Vertex Robotics",
+  "report_period": "H2 Quantitative Review",
+  "currency": "USD",
+  "title": "Vertex Robotics — Revenue & Margin Dual-Axis Performance",
+  "subtitle": "H2 Quantitative Review | Multi-Scale Financial Reconciliation",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "terminal_dark",
+    "fig_bg": "#0B1120",
+    "panel_bg": "#111827",
+    "panel_border": "#334155",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "grid_color": "#1E293B",
+    "palette": [
+      "#38BDF8",
+      "#34D399",
+      "#FBBF24",
+      "#F87171",
+      "#A78BFA",
+      "#FB7185"
+    ],
+    "accent_alert": "#EF4444",
+    "accent_positive": "#10B981",
+    "accent_negative": "#F43F5E"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Executive Snapshot",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_rev",
+          "title": "Cumulative Revenue",
+          "display_value": "$2,060M",
+          "numeric_value": 2060.0,
+          "unit": "$M",
+          "delta_text": "+11.4% YoY",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_margin",
+          "title": "Mean Operating Margin",
+          "display_value": "19.0%",
+          "numeric_value": 19.0,
+          "unit": "%",
+          "delta_text": "Target 16%",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_periods",
+          "title": "Periods Tracked",
+          "display_value": "8 Periods",
+          "numeric_value": 8.0,
+          "unit": "",
+          "delta_text": "Jan - Aug",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_cov",
+          "title": "Audit Threshold",
+          "display_value": "16% Margin",
+          "numeric_value": 16.0,
+          "unit": "%",
+          "delta_text": "Right Axis Reference",
+          "status": "warning"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "dual_main",
+      "title": "Quarterly Revenue ($M, Left) vs. Operating Margin (%, Right)",
+      "subtitle": "Bars map strictly to Left Axis ($M); Line & Target map strictly to Right Axis (%)",
+      "chart_type": "dual_axis_combo",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        8
+      ],
+      "x_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "series": [
+        {
+          "series_id": "rev_bars",
+          "name": "Gross Revenue ($M)",
+          "unit": "$M",
+          "values": [
+            180.0,
+            120.0,
+            200.0,
+            280.0,
+            360.0,
+            300.0,
+            220.0,
+            400.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#38BDF8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        },
+        {
+          "series_id": "margin_line",
+          "name": "Operating Margin (%)",
+          "unit": "%",
+          "values": [
+            12.0,
+            18.0,
+            28.0,
+            24.0,
+            8.0,
+            26.0,
+            14.0,
+            22.0
+          ],
+          "axis_side": "right",
+          "plot_kind": "line",
+          "color": "#FBBF24",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Gross Revenue ($M)",
+        "unit": "$M",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 500.0,
+        "tick_step": 50.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": {
+        "label": "Operating Margin (%)",
+        "unit": "%",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 32.0,
+        "tick_step": 4.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "thresholds": [
+        {
+          "label": "Target Margin (16%)",
+          "value": 16.0,
+          "axis_side": "right",
+          "color": "#EF4444",
+          "linestyle": "--"
+        }
+      ],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "regional_mix",
+      "title": "FY Mix by Division (% Share)",
+      "subtitle": "Annualized Revenue Allocation",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        8,
+        8,
+        4
+      ],
+      "x_labels": [
+        "Foundry Ops",
+        "FinTech Core",
+        "LATAM Ops",
+        "Edge Compute"
+      ],
+      "series": [
+        {
+          "series_id": "div_share",
+          "name": "Revenue Share (%)",
+          "unit": "%",
+          "values": [
+            21.0,
+            28.0,
+            27.0,
+            24.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#34D399",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Share (%)",
+        "unit": "%",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 40.0,
+        "tick_step": 10.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "subvariant": "implied_profit_at_period",
+    "periods": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "rev_vals": [
+      180.0,
+      120.0,
+      200.0,
+      280.0,
+      360.0,
+      300.0,
+      220.0,
+      400.0
+    ],
+    "margin_vals": [
+      12.0,
+      18.0,
+      28.0,
+      24.0,
+      8.0,
+      26.0,
+      14.0,
+      22.0
+    ],
+    "peak_rev_idx": 7,
+    "trough_rev_idx": 1,
+    "query_idx": 5,
+    "target_margin_thresh": 16.0
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "dashboard_id": "dual_axis_cross_read_tier_2_dense_s104",
+  "image_width": 1600,
+  "image_height": 1000,
+  "elements": [
+    {
+      "element_id": "dual_main_rev_bars_bar_0_0",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 138.2,
+        "y0": 592.1,
+        "x1": 196.5,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_1_1",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 250.4,
+        "y0": 466.0,
+        "x1": 308.7,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_2_2",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 362.6,
+        "y0": 642.5,
+        "x1": 420.9,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_3_3",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 474.8,
+        "y0": 768.7,
+        "x1": 533.2,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_4_4",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 587.0,
+        "y0": 491.2,
+        "x1": 645.4,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_5_5",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 699.2,
+        "y0": 718.2,
+        "x1": 757.6,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_6_6",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 811.4,
+        "y0": 440.8,
+        "x1": 869.8,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_rev_bars_bar_7_7",
+      "panel_id": "dual_main",
+      "kind": "bar",
+      "series_id": "rev_bars",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#1D4ED8",
+      "bbox": {
+        "x0": 923.6,
+        "y0": 390.3,
+        "x1": 982.0,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "regional_mix_div_share_bar_0_8",
+      "panel_id": "regional_mix",
+      "kind": "bar",
+      "series_id": "div_share",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#059669",
+      "bbox": {
+        "x0": 1156.2,
+        "y0": 588.9,
+        "x1": 1220.2,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "regional_mix_div_share_bar_1_9",
+      "panel_id": "regional_mix",
+      "kind": "bar",
+      "series_id": "div_share",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#059669",
+      "bbox": {
+        "x0": 1250.3,
+        "y0": 478.6,
+        "x1": 1314.4,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "regional_mix_div_share_bar_2_10",
+      "panel_id": "regional_mix",
+      "kind": "bar",
+      "series_id": "div_share",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#059669",
+      "bbox": {
+        "x0": 1344.5,
+        "y0": 541.6,
+        "x1": 1408.5,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "regional_mix_div_share_bar_3_11",
+      "panel_id": "regional_mix",
+      "kind": "bar",
+      "series_id": "div_share",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#059669",
+      "bbox": {
+        "x0": 1438.7,
+        "y0": 494.4,
+        "x1": 1502.7,
+        "y1": 920.0
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_0_0",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 0,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 160.4,
+        "y0": 715.9,
+        "x1": 174.4,
+        "y1": 729.9
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_1_1",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 1,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 272.6,
+        "y0": 676.5,
+        "x1": 286.6,
+        "y1": 690.5
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_2_2",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 2,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 384.8,
+        "y0": 361.2,
+        "x1": 398.8,
+        "y1": 375.2
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_3_3",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 3,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 497.0,
+        "y0": 440.1,
+        "x1": 511.0,
+        "y1": 454.1
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_4_4",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 4,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 609.2,
+        "y0": 558.3,
+        "x1": 623.2,
+        "y1": 572.3
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_5_5",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 5,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 721.4,
+        "y0": 400.6,
+        "x1": 735.4,
+        "y1": 414.6
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_6_6",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 6,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 833.6,
+        "y0": 518.9,
+        "x1": 847.6,
+        "y1": 532.9
+      }
+    },
+    {
+      "element_id": "dual_main_margin_line_pt_7_7",
+      "panel_id": "dual_main",
+      "kind": "point",
+      "series_id": "margin_line",
+      "period_index": 7,
+      "text": null,
+      "color_hex": "#D97706",
+      "bbox": {
+        "x0": 945.8,
+        "y0": 755.4,
+        "x1": 959.8,
+        "y1": 769.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_rev",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Cumulative Revenue: $2,260M",
+      "color_hex": null,
+      "bbox": {
+        "x0": 96.0,
+        "y0": 92.9,
+        "x1": 418.2,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_margin",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Mean Operating Margin: 18.2%",
+      "color_hex": null,
+      "bbox": {
+        "x0": 463.3,
+        "y0": 92.9,
+        "x1": 785.4,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_periods",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Periods Tracked: 8 Periods",
+      "color_hex": null,
+      "bbox": {
+        "x0": 830.6,
+        "y0": 92.9,
+        "x1": 1152.7,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "kpi_top_kpi_cov",
+      "panel_id": "kpi_top",
+      "kind": "kpi_card",
+      "series_id": null,
+      "period_index": null,
+      "text": "Audit Threshold: 16% Margin",
+      "color_hex": null,
+      "bbox": {
+        "x0": 1197.8,
+        "y0": 92.9,
+        "x1": 1520.0,
+        "y1": 210.4
+      }
+    },
+    {
+      "element_id": "dual_main_legend_0",
+      "panel_id": "dual_main",
+      "kind": "legend_text",
+      "series_id": null,
+      "period_index": null,
+      "text": null,
+      "color_hex": null,
+      "bbox": {
+        "x0": 102.5,
+        "y0": 295.9,
+        "x1": 287.2,
+        "y1": 361.7
+      }
+    }
+  ],
+  "ocr_tokens": [
+    {
+      "panel_id": "title",
+      "text": "Helios Grid Corp — Revenue & Margin Dual-Axis Performance",
+      "bbox": {
+        "x0": 390.0,
+        "y0": 35.0,
+        "x1": 1210.0,
+        "y1": 59.3
+      }
+    },
+    {
+      "panel_id": "subtitle",
+      "text": "Q4 2025 Board Pack | Multi-Scale Financial Reconciliation",
+      "bbox": {
+        "x0": 558.0,
+        "y0": 62.0,
+        "x1": 1042.0,
+        "y1": 79.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Cumulative Revenue",
+      "bbox": {
+        "x0": 183.4,
+        "y0": 112.7,
+        "x1": 330.8,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "$2,260M",
+      "bbox": {
+        "x0": 201.1,
+        "y0": 144.5,
+        "x1": 313.1,
+        "y1": 168.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "+11.4% YoY",
+      "bbox": {
+        "x0": 218.3,
+        "y0": 183.9,
+        "x1": 295.9,
+        "y1": 196.9
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Mean Operating Margin",
+      "bbox": {
+        "x0": 541.0,
+        "y0": 112.7,
+        "x1": 707.7,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "18.2%",
+      "bbox": {
+        "x0": 584.4,
+        "y0": 144.6,
+        "x1": 664.4,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Target 16%",
+      "bbox": {
+        "x0": 588.0,
+        "y0": 183.9,
+        "x1": 660.7,
+        "y1": 196.9
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Periods Tracked",
+      "bbox": {
+        "x0": 936.2,
+        "y0": 112.7,
+        "x1": 1047.1,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "8 Periods",
+      "bbox": {
+        "x0": 930.6,
+        "y0": 144.6,
+        "x1": 1052.6,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Jan - Aug",
+      "bbox": {
+        "x0": 962.6,
+        "y0": 183.9,
+        "x1": 1020.6,
+        "y1": 196.9
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Audit Threshold",
+      "bbox": {
+        "x0": 1303.1,
+        "y0": 112.7,
+        "x1": 1414.8,
+        "y1": 127.1
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "16% Margin",
+      "bbox": {
+        "x0": 1282.4,
+        "y0": 144.6,
+        "x1": 1435.4,
+        "y1": 168.0
+      }
+    },
+    {
+      "panel_id": "kpi_top",
+      "text": "Right Axis Reference",
+      "bbox": {
+        "x0": 1290.9,
+        "y0": 183.3,
+        "x1": 1426.9,
+        "y1": 197.4
+      }
+    },
+    {
+      "panel_id": "dual_main",
+      "text": "Quarterly Revenue ($M, Left) vs. Operating Margin (%, Right)",
+      "bbox": {
+        "x0": 265.6,
+        "y0": 238.0,
+        "x1": 854.6,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "dual_main",
+      "text": "Bars map strictly to Left Axis ($M); Line & Target map strictly to Right Axis (%)",
+      "bbox": {
+        "x0": 305.5,
+        "y0": 269.0,
+        "x1": 814.7,
+        "y1": 283.1
+      }
+    },
+    {
+      "panel_id": "regional_mix",
+      "text": "FY Mix by Division (% Share)",
+      "bbox": {
+        "x0": 1191.4,
+        "y0": 238.0,
+        "x1": 1467.4,
+        "y1": 255.4
+      }
+    },
+    {
+      "panel_id": "regional_mix",
+      "text": "Annualized Revenue Allocation",
+      "bbox": {
+        "x0": 1228.7,
+        "y0": 269.0,
+        "x1": 1430.1,
+        "y1": 283.1
+      }
+    }
+  ]
+}

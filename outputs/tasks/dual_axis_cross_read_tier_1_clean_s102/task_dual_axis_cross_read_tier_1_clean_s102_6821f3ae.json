@@ -1,0 +1,42 @@
+{
+  "task_id": "dual_axis_cross_read_tier_1_clean_s102_6821f3ae",
+  "seed": 102,
+  "family": "dual_axis_cross_read",
+  "tier": "tier_1_clean",
+  "capability_tested": "dual_axis_cross_read_value_mapping",
+  "image_path": "outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s102\\dual_axis_cross_read_tier_1_clean_s102.png",
+  "question": "Look at the dual-axis chart. The LEFT axis (bar chart) shows Gross Revenue in $M and the RIGHT axis (line chart) shows Operating Margin in %. Identify the period with the HIGHEST revenue bar. What is the Operating Margin (from the RIGHT axis / line) for that peak-revenue period? Answer with just the numeric percentage value.",
+  "answer_format_hint": "A single number representing the operating margin percentage (e.g., 18)",
+  "reference_answer": 14.0,
+  "verifier": {
+    "answer_type": "numeric",
+    "abs_tolerance": 2.0,
+    "rel_tolerance": null,
+    "unit": "%",
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": null
+  },
+  "evidence_element_ids": [
+    "dual_main_rev_bars_bar_5_5",
+    "dual_main_margin_line_pt_5_5"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 902.5,
+      "y0": 440.8,
+      "x1": 982.0,
+      "y1": 920.0
+    },
+    {
+      "x0": 935.2,
+      "y0": 637.1,
+      "x1": 949.2,
+      "y1": 651.1
+    }
+  ],
+  "why_visual_required": "The model must visually identify the tallest bar on the left axis, then trace horizontally to the line point and read that value from the separate right axis scale.",
+  "real_world_impact": "Misreading which axis a data series belongs to in analyst reports could cause incorrect margin forecasts, leading to flawed investment decisions.",
+  "dashboard_spec_path": "outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s102\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\dual_axis_cross_read_tier_1_clean_s102\\layout.json"
+}

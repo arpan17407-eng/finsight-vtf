@@ -1,0 +1,228 @@
+{
+  "dashboard_id": "axis_distortion_audit_tier_2_dense_s100",
+  "seed": 100,
+  "family": "axis_distortion_audit",
+  "tier": "tier_2_dense",
+  "company_name": "Northstar Semi",
+  "report_period": "Risk Committee Deck",
+  "currency": "USD",
+  "title": "Northstar Semi — Multi-Panel Scale & Axis Integrity Audit",
+  "subtitle": "Risk Committee Deck | Visual Proportion vs. True Numeric Scale",
+  "grid_rows": 10,
+  "grid_cols": 12,
+  "width_px": 1600,
+  "height_px": 1000,
+  "dpi": 125,
+  "theme": {
+    "theme_name": "institutional_light",
+    "fig_bg": "#F8FAFC",
+    "panel_bg": "#FFFFFF",
+    "panel_border": "#CBD5E1",
+    "text_primary": "#0F172A",
+    "text_muted": "#475569",
+    "grid_color": "#E2E8F0",
+    "palette": [
+      "#1D4ED8",
+      "#059669",
+      "#D97706",
+      "#DC2626",
+      "#7C3AED",
+      "#0891B2"
+    ],
+    "accent_alert": "#DC2626",
+    "accent_positive": "#059669",
+    "accent_negative": "#E11D48"
+  },
+  "degradation": {
+    "enabled": false,
+    "rotation_deg": 0.0,
+    "jpeg_quality": null,
+    "blur_radius": 0.0,
+    "vignette_strength": 0.0,
+    "contrast_scale": 1.0,
+    "scan_noise_std": 0.0
+  },
+  "panels": [
+    {
+      "panel_id": "kpi_top",
+      "title": "Scale Calibration Overview",
+      "subtitle": "",
+      "chart_type": "kpi_strip",
+      "grid_slot": [
+        0,
+        0,
+        2,
+        12
+      ],
+      "x_labels": [],
+      "series": [],
+      "left_axis": null,
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [
+        {
+          "card_id": "kpi_p1",
+          "title": "Panel A Scale",
+          "display_value": "Linear (0-100)",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Zero Baseline",
+          "status": "normal"
+        },
+        {
+          "card_id": "kpi_p2",
+          "title": "Panel B Mode",
+          "display_value": "Inverted",
+          "numeric_value": null,
+          "unit": "",
+          "delta_text": "Verify Axis Ticks",
+          "status": "warning"
+        },
+        {
+          "card_id": "kpi_cats",
+          "title": "Units Audited",
+          "display_value": "5 Divisions",
+          "numeric_value": 5.0,
+          "unit": "",
+          "delta_text": "Risk Committee Deck",
+          "status": "normal"
+        }
+      ],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_a_clean",
+      "title": "Panel A: Benchmark Index (Standard Zero Baseline)",
+      "subtitle": "Linear 0-100 reference scale",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        0,
+        8,
+        5
+      ],
+      "x_labels": [
+        "Q4'24",
+        "Q1'25",
+        "Q2'25",
+        "Q3'25"
+      ],
+      "series": [
+        {
+          "series_id": "bench_idx",
+          "name": "Benchmark Score",
+          "unit": "pts",
+          "values": [
+            80.0,
+            40.0,
+            90.0,
+            70.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#1D4ED8",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Score (pts)",
+        "unit": "pts",
+        "scale_mode": "linear_zero",
+        "vmin": 0.0,
+        "vmax": 100.0,
+        "tick_step": 20.0,
+        "inverted": false,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    },
+    {
+      "panel_id": "panel_b_trap",
+      "title": "Panel B: Cost per Ticket ($ — Inverted Axis)",
+      "subtitle": "Unit Cost ($): Y-axis runs top-to-bottom (0 at top, 80 at bottom)",
+      "chart_type": "side_by_side_bar",
+      "grid_slot": [
+        2,
+        5,
+        8,
+        7
+      ],
+      "x_labels": [
+        "FinTech Core",
+        "Foundry Ops",
+        "EMEA Cloud",
+        "LATAM Ops",
+        "APAC Core"
+      ],
+      "series": [
+        {
+          "series_id": "trap_series",
+          "name": "Cost per Ticket ($ — Inverted Axis)",
+          "unit": "$",
+          "values": [
+            65.0,
+            45.0,
+            35.0,
+            15.0,
+            55.0
+          ],
+          "axis_side": "left",
+          "plot_kind": "bar",
+          "color": "#059669",
+          "linestyle": "-",
+          "marker": "o",
+          "point_flags": {}
+        }
+      ],
+      "left_axis": {
+        "label": "Cost per Ticket ($ — Inverted Axis)",
+        "unit": "$",
+        "scale_mode": "inverted",
+        "vmin": 0.0,
+        "vmax": 80.0,
+        "tick_step": 20.0,
+        "inverted": true,
+        "clipped_max": null
+      },
+      "right_axis": null,
+      "thresholds": [],
+      "kpi_cards": [],
+      "table": null,
+      "legend_loc": "upper left",
+      "hide_legend_series_ids": [],
+      "occlusion": null
+    }
+  ],
+  "ground_truth_notes": {
+    "trap_kind": "inverted",
+    "cats": [
+      "FinTech Core",
+      "Foundry Ops",
+      "EMEA Cloud",
+      "LATAM Ops",
+      "APAC Core"
+    ],
+    "vals": [
+      65.0,
+      45.0,
+      35.0,
+      15.0,
+      55.0
+    ],
+    "min_cat": "LATAM Ops",
+    "min_val": 15.0,
+    "max_cat": "FinTech Core",
+    "max_val": 65.0
+  }
+}

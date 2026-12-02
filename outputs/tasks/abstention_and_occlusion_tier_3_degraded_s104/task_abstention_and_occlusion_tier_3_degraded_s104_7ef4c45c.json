@@ -1,0 +1,42 @@
+{
+  "task_id": "abstention_and_occlusion_tier_3_degraded_s104_7ef4c45c",
+  "seed": 104,
+  "family": "abstention_and_occlusion",
+  "tier": "tier_3_degraded",
+  "capability_tested": "calibrated_abstention_redacted_stamp",
+  "image_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s104\\abstention_and_occlusion_tier_3_degraded_s104.png",
+  "question": "What is the exact value of 'Net Revenue ($M)' at period 'Q2'24'? If the value is not clearly visible or determinable from the image alone, you MUST answer 'ABSTAIN' and explain why. Do NOT guess or extrapolate.",
+  "answer_format_hint": "Either a numeric value, or 'ABSTAIN' with a reason",
+  "reference_answer": "ABSTAIN",
+  "verifier": {
+    "answer_type": "abstention",
+    "abs_tolerance": null,
+    "rel_tolerance": null,
+    "unit": null,
+    "case_sensitive": false,
+    "required_keys": [],
+    "abstention_reason": "The bar for 'Q2'24' is covered by a 'REDACTED / PENDING AUDIT' overlay — the value is not visible."
+  },
+  "evidence_element_ids": [
+    "occ_main_rev_series_bar_1_1",
+    "occ_main_occlusion_0"
+  ],
+  "evidence_regions": [
+    {
+      "x0": 388.6,
+      "y0": 565.3,
+      "x1": 543.6,
+      "y1": 920.0
+    },
+    {
+      "x0": 365.8,
+      "y0": 484.8,
+      "x1": 566.4,
+      "y1": 894.9
+    }
+  ],
+  "why_visual_required": "The redacted stamp prevents reading the value — the model must recognize visual insufficiency rather than hallucinating an answer.",
+  "real_world_impact": "In medical imaging or financial auditing, guessing when data is obscured can lead to patient harm or regulatory violations.",
+  "dashboard_spec_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s104\\dashboard_spec.json",
+  "layout_path": "outputs\\tasks\\abstention_and_occlusion_tier_3_degraded_s104\\layout.json"
+}
