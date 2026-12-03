@@ -148,7 +148,7 @@ uv run vtf report --tasks-dir outputs/tasks --eval-dir outputs/eval_results_live
 
 ## 8. Limitations and Future Work
 
-- This submission reports no measurements of real models yet; simulated profiles validate the harness only. Live evaluation is supported through API keys.
+- Real-model evidence is limited to a six-task live pilot with one model (Section 9); the simulated profiles in Section 5 validate the harness only. Live evaluation is supported through API keys.
 - All images are synthetic; real-world filings and screenshots may behave differently.
 - Six task families and three tiers are a starting set. Future work: more families, more chart types and more providers.
 - Failure-mode counts and simulated-profile outputs come from the committed run and are meant only to validate the harness.
