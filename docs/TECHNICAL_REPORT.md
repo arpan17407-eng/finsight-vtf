@@ -152,3 +152,29 @@ uv run vtf report --tasks-dir outputs/tasks --eval-dir outputs/eval_results_live
 - All images are synthetic; real-world filings and screenshots may behave differently.
 - Six task families and three tiers are a starting set. Future work: more families, more chart types and more providers.
 - Failure-mode counts and simulated-profile outputs come from the committed run and are meant only to validate the harness.
+
+---
+
+## 9. Live Pilot: Gemini 3.5 Flash-Lite (6 tasks)
+
+To check the harness end to end with a real model, we ran one live evaluation on a six-task subset (one task per family, `tier_1_clean`, seed 100) with `gemini/gemini-3.5-flash-lite`. The run used the same tasks, verifier and scoring as the offline baselines. Raw output: `outputs_live_subset/eval/predictions.json`.
+
+| Family | Result | Score | Failure mode |
+|---|---|---:|---|
+| `abstention_and_occlusion` | correct | 1.0 | none |
+| `axis_distortion_audit` | incorrect | 0.2 | `axis_scale_trap` |
+| `cross_panel_reconciliation` | correct | 1.0 | none |
+| `dense_legend_series_tracing` | correct | 1.0 | none |
+| `dual_axis_cross_read` | correct | 1.0 | none |
+| `visual_anomaly_and_waterfall` | incorrect | 0.0 | `visual_encoding_missed` |
+
+Overall: 4 of 6 tasks correct.
+
+- On the abstention-family task of this seed the target value was readable, and the model read it correctly (90). This pilot therefore does not test abstention under occlusion.
+- It failed the axis distortion audit and the waterfall visual-flag task, the two families where the OCR-only baseline also scores 0.0%.
+- **Caveat:** six tasks, one model, the clean tier and a single seed. This is a pilot that confirms the live pipeline works, not a statistically meaningful comparison. Free-tier request limits capped the run size.
+
+### Additional limitations from the live pilot
+
+- Real-model evidence is limited to this six-task pilot with one model; the simulated profiles in Section 5 validate the harness only. Larger live evaluations are future work.
+- The live pilot did not include an occluded abstention task; testing a real model's abstention behaviour is future work.

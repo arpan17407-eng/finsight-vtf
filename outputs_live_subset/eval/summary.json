@@ -1,0 +1,63 @@
+{
+  "total_predictions": 6,
+  "models": {
+    "gemini/gemini-3.5-flash-lite": {
+      "mode": "live",
+      "total": 6,
+      "correct": 4,
+      "accuracy": 0.667,
+      "avg_score": 0.7,
+      "abstention_calibration_acc": 1.0,
+      "by_family": {
+        "abstention_and_occlusion": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "avg_score": 1.0
+        },
+        "axis_distortion_audit": {
+          "n": 1,
+          "correct": 0,
+          "accuracy": 0.0,
+          "avg_score": 0.2
+        },
+        "cross_panel_reconciliation": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "avg_score": 1.0
+        },
+        "dense_legend_series_tracing": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "avg_score": 1.0
+        },
+        "dual_axis_cross_read": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0,
+          "avg_score": 1.0
+        },
+        "visual_anomaly_and_waterfall": {
+          "n": 1,
+          "correct": 0,
+          "accuracy": 0.0,
+          "avg_score": 0.0
+        }
+      },
+      "by_tier": {
+        "tier_1_clean": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.667,
+          "avg_score": 0.7
+        }
+      },
+      "failure_modes": {
+        "axis_scale_trap": 1,
+        "visual_encoding_missed": 1
+      }
+    }
+  }
+}
