@@ -141,7 +141,7 @@ uv run vtf report --tasks-dir outputs/tasks --eval-dir outputs/eval_results_live
 
 - **Language and runtime:** Python 3.12 (`uv` package manager)
 - **Libraries:** `matplotlib>=3.9`, `pillow>=10.4`, `numpy>=1.26`, `pydantic>=2.7`, `pytest>=8.0`
-- **Live provider adapters implemented:** OpenRouter, Google Gemini REST API, OpenAI Chat Completions, Anthropic Messages API (none invoked during the offline run; the dry run uses deterministic baselines and explicitly labeled simulated profiles).
+- **Live provider adapters implemented:** OpenRouter, Google Gemini REST API, OpenAI Chat Completions, Anthropic Messages API. Only the Gemini adapter was used, once, for the six-task live pilot in Section 9; the main 108-task run uses deterministic baselines and explicitly labeled simulated profiles.
 - **Development assistance:** Built with Google Antigravity IDE and its built-in coding agent (Gemini). Claude (Anthropic chat assistant) was used for planning, review, and drafting the submission deck and documentation.
 
 ---
