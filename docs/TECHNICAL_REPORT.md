@@ -2,6 +2,7 @@
 
 > **Innodata AI Hackathon — Track 2: Visual Problem & Model Evaluation**
 > **Domain:** Dense Quantitative & Financial Intelligence Dashboards
+Team: Highest in the Room (Arpan)
 
 ---
 
@@ -97,24 +98,29 @@ Command executed: `vtf run-all --seeds 100-105 --families all --tiers all --out 
 
 | Model / Baseline | Mode | Overall Acc | Avg Score | Dual-Axis | Axis Traps | Cross-Panel | Legend Trace | Waterfall | Abstention |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `baseline/oracle` | `baseline` | **100.0%** | 1.000 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
-| `baseline/text_only` | `baseline` | **1.9%** | 0.086 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 11.1% |
-| `baseline/ocr_only` | `baseline` | **12.0%** | 0.137 | 11.1% | 0.0% | 33.3% | 11.1% | 0.0% | 16.7% |
-| `baseline/always_abstain` | `baseline` | **11.1%** | 0.111 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 66.7% |
-| `simulated/frontier_calibrated_vlm` | `simulated_dry_run` | **72.2%** | 0.738 | 88.9% | 66.7% | 77.8% | 50.0% | 77.8% | 72.2% |
-| `simulated/axis_naive_vlm` | `simulated_dry_run` | **39.8%** | 0.410 | 50.0% | 22.2% | 55.6% | 44.4% | 50.0% | 16.7% |
-| `simulated/ocr_heavy_vlm` | `simulated_dry_run` | **37.0%** | 0.392 | 38.9% | 16.7% | 72.2% | 22.2% | 44.4% | 27.8% |
+| `baseline/oracle` | baseline | 100.0% | 1.000 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| `baseline/text_only` | baseline | 1.9% | 0.086 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 11.1% |
+| `baseline/ocr_only` | baseline | 12.0% | 0.133 | 5.6% | 0.0% | 33.3% | 16.7% | 0.0% | 16.7% |
+| `baseline/always_abstain` | baseline | 11.1% | 0.111 | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 66.7% |
+| `simulated/frontier_calibrated_vlm` | simulated_dry_run | 54.6% | 0.563 | 61.1% | 50.0% | 72.2% | 55.6% | 50.0% | 38.9% |
+| `simulated/axis_naive_vlm` | simulated_dry_run | 48.1% | 0.497 | 50.0% | 38.9% | 66.7% | 44.4% | 61.1% | 27.8% |
+| `simulated/ocr_heavy_vlm` | simulated_dry_run | 38.9% | 0.404 | 55.6% | 16.7% | 61.1% | 38.9% | 33.3% | 27.8% |
 
 ### Key Analytical Takeaways
-1. **Visual Necessity Proven Empirically:** Blind text guessing achieves **1.9%**, and a simulated OCR-only pipeline with access to all rendered text tokens achieves only **12.0%** (`0.0%` on axis scale traps and waterfall visual flags), proving tasks require true geometric and visual-state grounding.
-2. **Difficulty Tier Sensitivity:** In the calibrated dry-run profile, accuracy drops sharply from **91.7%** (`tier_1_clean`) to **63.9%** (`tier_2_dense`) and **61.1%** (`tier_3_degraded`), highlighting sensitivity to visual clutter, crossing curves, and scan/JPEG degradation.
-3. **Failure Mode Concentration:** Non-oracle errors concentrate on `axis_scale_trap` (71), `legend_trace_confusion` (67), `visual_encoding_missed` (59), `dual_axis_mapping_error` (56), `cross_panel_reconciliation_miss` (47), and `overconfident_hallucination` (46), plus `false_abstention` (96) on naive abstainers.
+
+1. **The tasks require the image.** A blind text-only baseline scores **1.9%**, and an OCR-only baseline that sees every rendered text token scores **12.0%** (0.0% on axis scale traps and waterfall visual flags).
+2. **Blanket abstention does not win.** Always abstaining scores 11.1% overall: 66.7% on the abstention family and 0.0% on every other family.
+3. **The harness separates capability profiles.** The calibrated profile scores 54.6% overall, the axis-naive profile 48.1% and the OCR-heavy profile 38.9%. On axis traps the axis-naive profile drops to 38.9% (calibrated: 50.0%) and the OCR-heavy profile to 16.7%, which shows the benchmark is sensitive to the weaknesses it was designed to expose.
+4. **Difficulty tiers.** The accuracy-by-tier chart (`accuracy_by_tier.png`) shows each profile from clean to degraded images. Simulated profiles are hand-specified and not guaranteed to decline smoothly, so we draw no conclusion about real models from that curve.
+5. **Failure mode concentration.** Across non-oracle evaluations the most frequent failures are `false_abstention` (96, equal to the number of tasks the always-abstain baseline gets wrong), `axis_scale_trap` (71), `legend_trace_confusion` (70), `visual_encoding_missed` (69), `dual_axis_mapping_error` (60), `cross_panel_reconciliation_miss` (48) and `overconfident_hallucination` (45). See `failure_taxonomy.png`.
+
+The `simulated/` profiles validate the harness; they are not measurements of real models.
 
 ---
 
 ## 6. Running Live Frontier Multimodal Evaluation
 
-Live multimodal evaluation adapters are built into `src/finsight_vtf/providers.py` (supporting **OpenRouter**, **Google Gemini**, **OpenAI**, and **Anthropic** with zero external SDK dependencies):
+Live multimodal evaluation adapters are built into `src/finsight_vtf/providers.py` (supporting **OpenRouter**, **Google Gemini**, **OpenAI**, and **Anthropic** with zero external SDK dependencies). Example (model names are illustrative; check the provider's current model list):
 
 ```bash
 # Configure API key in .env or environment (e.g. OPENROUTER_API_KEY)
@@ -131,5 +137,13 @@ uv run vtf report --tasks-dir outputs/tasks --eval-dir outputs/eval_results_live
 
 - **Language & Runtime:** Python 3.12 (`uv` package manager)
 - **Libraries:** `matplotlib>=3.9`, `pillow>=10.4`, `numpy>=1.26`, `pydantic>=2.7`, `pytest>=8.0`
-- **Live Provider Adapters Implemented:** OpenRouter, Google Gemini REST API, OpenAI Chat Completions, Anthropic Messages API (none invoked during offline run; dry-run uses deterministic baselines and explicitly labeled simulated profiles).
-- **Development Assistance:** Built and verified with AI coding assistance in Antigravity.
+- **Live Provider Adapters Implemented:** OpenRouter, Google Gemini REST API, OpenAI Chat Completions, Anthropic Messages API (none invoked during the offline run; the dry run uses deterministic baselines and explicitly labeled simulated profiles).
+- **Development Assistance:** Built with Google Antigravity IDE and its built-in coding agent (Gemini). Claude (Anthropic chat assistant) was used for planning, review, and drafting the submission deck and documentation.
+
+---
+
+## 8. Limitations and Future Work
+
+- This submission reports no measurements of real models yet; simulated profiles validate the harness only. Live evaluation is supported through API keys.
+- All images are synthetic; real-world filings and screenshots may behave differently.
+- Six task families and three tiers are a starting set. Future work: more families, more chart types and more providers.
