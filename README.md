@@ -1,107 +1,89 @@
-# FinSight-VTF — Visual Task Factory for Dense Quantitative & Financial Dashboards
+# FinSight-VTF: Visual Task Factory for Dense Financial Dashboards
 
-> **Innodata AI Hackathon — Track 2: Visual Problem & Model Evaluation**
+Innodata AI Hackathon, Track 2 (Visual Problem & Model Evaluation). Team: Highest in the Room (Arpan).
 
-## Overview
+FinSight-VTF generates synthetic financial dashboards (dual axes, truncated axes, dense legends, waterfalls, occluded values) from a seeded data spec, writes questions whose answers are computed from that spec (no language model in the ground-truth loop), validates every task, and scores AI models on them.
 
-**FinSight-VTF** is an automated visual task factory and multimodal evaluation pipeline targeting **dense quantitative and financial intelligence dashboards**. Rather than collecting static benchmarks vulnerable to contamination or OCR shortcuts, FinSight-VTF synthesizes structured financial world states (`DashboardSpec`), renders exact `1600×1000` multi-panel dashboards with pixel-level bounding-box tracking (`LayoutRegistry`), derives algebraic oracle reference answers without any LLM in the ground-truth loop, and validates every generated task through independent visual, counterfactual, and mutation gates.
+- Live inspector: https://arpan17407-eng.github.io/finsight-vtf/
+- Technical report: [docs/TECHNICAL_REPORT.md](docs/TECHNICAL_REPORT.md)
+- Submission deck: [docs/FinSight_VTF_submission_deck.pptx](docs/FinSight_VTF_submission_deck.pptx)
 
-## 6 Visual Capabilities Tested
+## What is in the benchmark
 
-| Family | Visual Capability | Why OCR / Text Priors Fail | Answer Type |
-|---|---|---|---|
-| `dual_axis_cross_read` | Left vs. right Y-axis attribution & cross-scale arithmetic | No inline point value labels; must align bars/lines to distinct axes | `NUMERIC` |
-| `axis_distortion_audit` | Detecting truncated baselines, inverted Y-axes, and `log10` scales | Bar heights visually contradict true axis tick magnitudes | `STRUCTURED_JSON` |
-| `cross_panel_reconciliation` | Reconciling plotted stacked bar heights against ledger tables | Table looks internally plausible even when chart stack contradicts it | `STRUCTURED_JSON` |
-| `dense_legend_series_tracing` | Matching color + marker + dash style across crossing lines | Curves intersect repeatedly with no point text labels | `ORDERED_LIST` / `NUMERIC` |
-| `visual_anomaly_and_waterfall` | Decoding `////` Pro-Forma hatching & thick red audit-flag borders | Companion table omits visual flag encodings | `STRUCTURED_JSON` |
-| `abstention_and_occlusion` | Calibrated `ABSTAIN` under redaction, legend overlap, clipped axis, or omitted legend entries vs. readable controls | Requires geometric verification of visual insufficiency | `ABSTENTION` / `NUMERIC` |
+108 tasks = 6 seeds (100 to 105) x 6 task families x 3 difficulty tiers.
 
-## 3 Controlled Difficulty Tiers
+Families: dual-axis cross-read, axis distortion audit, cross-panel reconciliation, dense legend series tracing, visual anomaly and waterfall, abstention and occlusion.
+Tiers: `tier_1_clean`, `tier_2_dense`, `tier_3_degraded` (scan-style artifacts).
 
-- **`tier_1_clean`**: Crisp institutional light/editorial themes, moderate density.
-- **`tier_2_dense`**: High density (more periods/series, dark terminal themes, tighter gridlines).
-- **`tier_3_degraded`**: Realistic document capture degradations (rotation skew, Gaussian blur, illumination vignette, contrast compression, scan noise, and JPEG artifacts).
+## Requirements
 
-## Quick Start
+- Python 3.12
+- [uv](https://docs.astral.sh/uv/) for the environment and dependencies
+
+Packages (versions in `pyproject.toml`): matplotlib (rendering), Pillow (degradation), NumPy (noise and pixel checks), pydantic (typed specs), pytest (tests). Live model adapters use only the standard library.
+
+## How to run
 
 ```bash
-# 1. Install dependencies (Python >= 3.11 via uv)
 uv sync
 
-# 2. Run automated unit, integration, counterfactual, and mutation tests
+# Full pipeline: generate, validate, mutation test, offline evaluation, report
+uv run vtf run-all --seeds 100-105 --families all --tiers all --out outputs_run
+
+# Tests (expected: 24 passed)
 uv run pytest -v
 
-# 3. Run the entire end-to-end pipeline (generate -> validate -> mutate-test -> evaluate -> report)
-uv run vtf run-all --seeds 100-105 --families all --tiers all --out outputs
+# Open the interactive inspector
+# Windows: start outputs_run\reports\inspector.html
 ```
 
-### Individual CLI Commands
+The committed `outputs/` folder holds the sample run used in the report. Use a different `--out` folder (for example `outputs_run`) to avoid overwriting it. No API key is needed for any of the above.
+
+### Individual stages
 
 ```bash
-# Generate task packages
-uv run vtf generate --seeds 100-105 --families all --tiers all --out outputs
-
-# Run independent validation gates + visual counterfactual checks
-uv run vtf validate --tasks-dir outputs/tasks --counterfactuals
-
-# Run verifier mutation testing (deliberately broken answer detection)
-uv run vtf mutate-test --tasks-dir outputs/tasks
-
-# Run offline baselines & dry-run VLM profiles
-uv run vtf evaluate --tasks-dir outputs/tasks --mode all-offline --out outputs/eval_results
-
-# Run live frontier VLMs (requires API key in .env or environment)
-uv run vtf evaluate --tasks-dir outputs/tasks --mode live \
-  --models openrouter/google/gemini-2.5-pro,openrouter/openai/gpt-4.1 \
-  --out outputs/eval_results_live
-
-# Generate PNG charts, Markdown summary, and interactive HTML Task Inspector
-uv run vtf report --tasks-dir outputs/tasks --eval-dir outputs/eval_results --out outputs/reports
+uv run vtf generate --seeds 100-105 --families all --tiers all --out outputs_run
+uv run vtf validate --tasks-dir outputs_run/tasks --counterfactuals
+uv run vtf mutate-test --tasks-dir outputs_run/tasks
+uv run vtf evaluate --tasks-dir outputs_run/tasks --mode all-offline --out outputs_run/eval_results
+uv run vtf report --tasks-dir outputs_run/tasks --eval-dir outputs_run/eval_results --out outputs_run/reports
 ```
 
-## Verified Benchmark Summary (108 Tasks)
+### Optional: live model evaluation
 
-From `uv run vtf run-all --seeds 100-105 --families all --tiers all --out outputs`:
+Copy `.env.example` to `.env`, add one API key (for example `GEMINI_API_KEY`), then:
 
-- **Automated Test Suite (`pytest`):** `24/24` tests passing
-- **Independent Validation Gates & Counterfactuals:** `108/108` tasks passed (`outputs/validation_report.json`)
-- **Verifier Mutation Kill Rate:** `357/357` broken answers rejected (`100.0%` kill rate, `outputs/mutation_report.json`)
-- **Offline Baselines & Simulated Dry-Run Profiles** (`outputs/eval_results/summary.json`):
-  - `baseline/oracle` (`baseline`): **100.0%** (108/108)
-  - `baseline/text_only` (`baseline`): **1.9%** (2/108) — confirms tasks cannot be solved from question text alone
-  - `baseline/ocr_only` (`baseline`): **12.0%** (13/108) — confirms extracted OCR text without visual geometry fails
-  - `baseline/always_abstain` (`baseline`): **11.1%** (12/108)
-  - `simulated/frontier_calibrated_vlm` (`simulated_dry_run`): **72.2%** (78/108)
-  - `simulated/axis_naive_vlm` (`simulated_dry_run`): **39.8%** (43/108)
-  - `simulated/ocr_heavy_vlm` (`simulated_dry_run`): **37.0%** (40/108)
-
-> Note: `simulated/*` entries are explicitly tagged `simulated_dry_run` capability diagnostics for offline verification. Supply API keys in `.env` (see `.env.example`) and pass `--mode live` for live frontier VLM benchmarking.
-
-## Repository Structure
-
-```text
-├── docs/
-│   ├── TECHNICAL_REPORT.md          # Full architecture, methodology, & validation findings
-│   └── DECK_GUIDE.md                # Slide-by-slide mapping for submission_deck_template.pptx
-├── outputs/
-│   ├── tasks/                       # 108 generated dashboards (PNG, spec JSON, layout JSON, task JSON)
-│   ├── validation_report.json       # 108/108 gate results + counterfactual diffs
-│   ├── mutation_report.json         # 357/357 verifier mutant kill evidence
-│   ├── eval_results/                # Predictions & aggregated capability/tier/failure metrics
-│   └── reports/                     # PNG charts, SUMMARY.md, and interactive inspector.html
-├── src/finsight_vtf/
-│   ├── schema.py                    # Pydantic data contracts
-│   ├── generator.py                 # Procedural world-state generator (6 families, 3 tiers)
-│   ├── renderer.py                  # Deterministic Matplotlib/Pillow renderer + LayoutRegistry
-│   ├── synthesizer.py               # Independent algebraic oracle task & evidence synthesizer
-│   ├── verifier.py                  # Deterministic typed scoring engine
-│   ├── gates.py                     # Pixel/contrast/occlusion gates, counterfactuals & mutation tests
-│   ├── providers.py                 # Pluggable HTTP adapters (OpenRouter, Gemini, OpenAI, Anthropic)
-│   ├── evaluator.py                 # Baselines (oracle/text/ocr/abstain), dry-run & live runner
-│   ├── reporter.py                  # Charts, Markdown report, and interactive HTML Task Inspector
-│   └── cli.py                       # `vtf` CLI entry point
-├── tests/
-│   └── test_pipeline.py             # 24 unit, integration, counterfactual, and mutation tests
-└── submission_deck_template.pptx    # Exported Hackathon submission slide template
+```bash
+uv run vtf evaluate --tasks-dir outputs_run/tasks --mode live --models gemini/gemini-3.5-flash-lite --out outputs_run/eval_live
 ```
+
+Model names change over time; check the provider's current model list. A six-task live pilot (Gemini 3.5 Flash-Lite, 4 of 6 correct) is in `outputs_live_subset/eval`.
+
+## Repository layout
+
+```
+src/finsight_vtf/
+  cli.py          vtf command line (run-all, generate, validate, mutate-test, evaluate, report)
+  schema.py       typed data models
+  generator.py    seeded world-state (dashboard spec) generator
+  renderer.py     image renderer and layout tracker
+  synthesizer.py  questions, oracle answers and verifier specs
+  verifier.py     typed answer verifier
+  gates.py        validation gates, counterfactual check and mutation suite
+  evaluator.py    baselines, simulated profiles and live evaluation
+  providers.py    live model adapters (OpenRouter, Gemini, OpenAI, Anthropic)
+  reporter.py     charts, SUMMARY.md and HTML inspector
+tests/            automated tests (see tests/README.md)
+outputs/          sample run: tasks, reports, validation and mutation reports
+outputs_live_subset/eval/   six-task live pilot results
+docs/             technical report and submission deck
+```
+
+## Results at a glance (sample run in `outputs/`)
+
+- 108 of 108 tasks pass the validation gates
+- 357 of 357 broken answers rejected by the verifier (100% mutant kill rate)
+- 24 of 24 tests pass
+- Regenerating with the same seeds gives an identical manifest (only the timestamp differs)
+
+The `simulated/` model profiles validate the harness; they are not measurements of real models.
